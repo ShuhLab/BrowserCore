@@ -15,3 +15,6 @@ Local staging commit `e3bcc5652319cba5cd9ba1a3928ef8146b1aa1d3` (not a public so
 - [G2 Thunderbit reviews](https://www.g2.com/products/thunderbit/reviews) — 6 May 2026: small-business operator reports difficulties with infinite scrolling on large datasets.
 - [Independent operator request](https://www.reddit.com/r/learnjavascript/comments/1g6kbo3/) — 18 October 2024: internal table exposes only about 20 of 200 rows at once.
 - [Web Scraper documentation](https://webscraper.io/documentation/guides/pagination-load-more-infinite-scroll) describes native tool alternatives; no generic bulk scraper is being added. No paid demand for Browser Core established.
+
+
+**Private RC2 source-only QA — 29 November 2026:** Browser Core connects user-authorized Chrome tabs to ChatGPT or Claude for website actions. A private page-summary reliability correction flags omitted descriptive metadata; 157 Python, 21 recovery and 82 JavaScript checks passed on isolated Linux. No new package, permission, tool or production capability. Mac acceptance and full installer rollback remain unverified. [Status, example and FAQ](mac-0729-rc2-preflight-staging.md#29-november-2026--private-rc2-page-summary-reliability-source-only).
