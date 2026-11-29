@@ -195,3 +195,10 @@ Browser Core connects user-authorized Chrome tabs to ChatGPT or Claude for websi
 Browser Core connects the Chrome tabs you authorize to ChatGPT or Claude for website actions. When updating the local browser integration, the installer must preserve existing files and reject incomplete candidate assets before copying them. The consolidated private RC2 candidate includes an internal installer-write hardening correction. Six new regression cases, 148 Python tests total, 21 recovery QA cases and seven JavaScript suites passed in isolated Linux fixtures; all 40 packaged payload files match the source inventory. The private archive is unsigned and unnotarized. Full transactional rollback, service recovery and real macOS acceptance remain unverified. Do not install on a working profile. No new public capability, permission, download or signed update; technical details remain private pending safe release.
 
 [Private staging status and limitations](docs/mac-0729-rc2-preflight-staging.md).
+
+
+## 29 November 2026 — private RC2 page-summary reliability (source only)
+
+Browser Core connects the Chrome tabs you authorize to ChatGPT or Claude for website actions. When checking a complex page, the assistant should receive a bounded summary rather than lose its connection. A private source-only correction marks omitted descriptive metadata; 157 Python, 21 recovery and 82 JavaScript checks passed on isolated Linux. The summary is not a full export. If incomplete, inspect the page manually or use a supported export. No new permissions or tools. Existing unsigned archive, public preview and signed update are unchanged; no macOS acceptance or complete installer rollback. This correction is not available for installation. Technical details remain private pending safe release.
+
+[Private staging status](docs/mac-0729-rc2-preflight-staging.md).
