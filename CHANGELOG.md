@@ -1,5 +1,13 @@
 ## Unreleased — RC2 installer coordination (source only)
 
+
+## 29 November 2026 — private RC2 portal final draft readback
+
+Browser Core connects the Chrome tabs you explicitly authorize to ChatGPT or Claude for website actions. When copying form data, a later edit may reset an earlier field. In the private RC2 candidate, all mapped destination values are checked again at completion; disagreement or unavailable verification requests human review without automatic retry or submission. This is a point-in-time draft check, not proof of persistence or server-side saving. The private unsigned consolidated Mac archive includes this and the earlier page-summary correction; 170 Python, 21 recovery and 84 JavaScript checks passed on isolated Linux, and the archive inventory matches. No new public capability, permission, download or signed update. Real macOS installation and full rollback remain unverified. Do not install on a working profile.
+
+[Staging status and limits](docs/mac-0729-rc2-preflight-staging.md#29-november-2026--private-rc2-portal-final-draft-readback).
+
+
 **28 November 2026 — safety guidance:** Browser Core connects Chrome tabs you authorize to ChatGPT or Claude for website actions. In existing attended previews, leave automatic child-tab access/recovery disabled and authorize each intended tab separately until a verified update is available. Private RC2 testing requires separate authorization for browser-created tabs; the opt-in explicit same-site creation path remains under test. This is not a public release or a change to the signed update channel. [Details and limits](docs/mac-0729-rc2-preflight-staging.md#28-november-2026--private-rc2-independent-tab-authorization).
 
 **Private RC2 source-only QA — 28 November 2026:** Browser Core connects user-authorized Chrome tabs to ChatGPT or Claude for website actions. A private installer change prevents an attended update from proceeding while the automatic updater holds the same lock, and vice versa, in isolated Linux tests. Seven new cases passed; 156 Python, 21 recovery and seven JavaScript suites passed. No new public package, permission or capability. Full rollback and real macOS acceptance remain unverified. [Details and FAQ](docs/mac-0729-rc2-preflight-staging.md#28-november-2026--private-rc2-installer-update-coordination-source-only).
