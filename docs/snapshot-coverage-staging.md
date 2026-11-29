@@ -18,3 +18,9 @@ Local staging commit `e3bcc5652319cba5cd9ba1a3928ef8146b1aa1d3` (not a public so
 
 
 **Private RC2 source-only QA — 29 November 2026:** Browser Core connects user-authorized Chrome tabs to ChatGPT or Claude for website actions. A private page-summary reliability correction flags omitted descriptive metadata; 157 Python, 21 recovery and 82 JavaScript checks passed on isolated Linux. No new package, permission, tool or production capability. Mac acceptance and full installer rollback remain unverified. [Status, example and FAQ](mac-0729-rc2-preflight-staging.md#29-november-2026--private-rc2-page-summary-reliability-source-only).
+
+## 29 November 2026 — private RC2 portal final draft readback
+
+Browser Core connects the Chrome tabs you explicitly authorize to ChatGPT or Claude for website actions. When copying form data, a later edit may reset an earlier field. In the private RC2 candidate, all mapped destination values are checked again at completion; disagreement or unavailable verification requests human review without automatic retry or submission. This is a point-in-time draft check, not proof of persistence or server-side saving. The private unsigned consolidated Mac archive includes this and the earlier page-summary correction; 170 Python, 21 recovery and 84 JavaScript checks passed on isolated Linux, and the archive inventory matches. No new public capability, permission, download or signed update. Real macOS installation and full rollback remain unverified. Do not install on a working profile.
+
+[Staging status and limits](mac-0729-rc2-preflight-staging.md#29-november-2026--private-rc2-portal-final-draft-readback).
