@@ -1,5 +1,8 @@
 # Current release — 25 November 2026
 
+**Private RC2 source-only QA — 29 November 2026:** Browser Core connects user-authorized Chrome tabs to ChatGPT or Claude for website actions. A private page-summary reliability correction flags omitted descriptive metadata; 157 Python, 21 recovery and 82 JavaScript checks passed on isolated Linux. No new package, permission, tool or production capability. Mac acceptance and full installer rollback remain unverified. [Status, example and FAQ](mac-0729-rc2-preflight-staging.md#29-november-2026--private-rc2-page-summary-reliability-source-only).
+
+
 **28 November 2026 — safety guidance:** Browser Core connects Chrome tabs you authorize to ChatGPT or Claude for website actions. In existing attended previews, leave automatic child-tab access/recovery disabled and authorize each intended tab separately until a verified update is available. Private RC2 testing requires separate authorization for browser-created tabs; the opt-in explicit same-site creation path remains under test. This is not a public release or a change to the signed update channel. [Details and limits](mac-0729-rc2-preflight-staging.md#28-november-2026--private-rc2-independent-tab-authorization).
 
 **Private RC2 source-only QA — 28 November 2026:** Browser Core connects user-authorized Chrome tabs to ChatGPT or Claude for website actions. A private installer change prevents overlapping manual and automatic updates in isolated Linux tests (156 Python, 21 recovery and seven JavaScript suites). No new download, permission or capability; full rollback and Mac acceptance remain unverified. [Details and FAQ](mac-0729-rc2-preflight-staging.md#28-november-2026--private-rc2-installer-update-coordination-source-only).
