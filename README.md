@@ -1,5 +1,16 @@
 # Browser Core — your browser, under your control
 
+## 30 November 2026 — attended preview 0.7.31: automatic access to agent-created tabs
+
+Browser Core lets ChatGPT or Claude act in Chrome tabs the owner authorizes. **New 0.7.31** can attach tabs on **other public HTTPS websites automatically when Browser Core itself explicitly creates them**. The owner must first share one starting tab, then enable **🌐 Автодоступ к новым вкладкам агента** in the extension and approve **Chrome's broad all-HTTPS optional host permission once**. This is a genuine broad technical Chrome permission, but Browser Core's implementation attaches only explicitly agent-created tabs. Tabs opened manually or by unrelated site popups remain unshared.
+
+The user can pause, revoke the parent, or turn the setting off to revoke globally delegated child handles. HTTP, IP literals, localhost, internal pages and incognito are not auto-attached. Automatic file access, publication, payments or logins are not implied.
+
+[Mac 0.7.31 preview](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.31-beta.zip) · [Chrome 0.7.31](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.31.zip) · [Linux BYO 0.7.31](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.31-beta.tar.gz) · [Setup, security and tests](docs/agent-created-auto-access-0731.md).
+
+**Status:** immutable separately installed preview; 190 Python and 125 JS checks passed. Real owner-Mac/Chrome acceptance, Apple signing and production update/rollback are outstanding. The **signed automatic-update feed remains at 0.7.27-beta**. This preview also carries the source-level 0.7.30 version-reporting correction, but physical audio testing is still pending. No production service or installed browser was changed.
+
+
 ## 30 November 2026 — attended preview 0.7.30: visible browser actions + Google Flow diagnosis
 
 **Known issue — 30 November 2026 (0.7.30 attended preview):** The extension's audio path reports version 0.7.30 while its tab announcement reports 0.7.29. The local agent rejects the mismatched audio payload (`CAPTURE_EXTENSION_MISMATCH`). Do not rely on audio capture in this preview. A private staging source fix now uses the installed manifest version for both; synthetic protocol checks and regression tests pass. No corrected package has been published, real Mac/audio acceptance is pending, and the signed update channel is unchanged. Do not weaken the version or consent check. [Scope and status](docs/visible-workspace-flow-0730.md#known-issue--audio-version-consistency).
