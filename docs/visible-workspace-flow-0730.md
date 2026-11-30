@@ -2,6 +2,10 @@
 
 **Attended technical preview, 30 November 2026.** Browser Core connects only the Chrome tabs you deliberately share with ChatGPT or Claude, so the assistant can interact with websites under your control. This preview adds an optional visual representation of those actions. It is **not** an independent AI model or a replacement for Chrome.
 
+## Known issue — audio version consistency
+
+**Known issue — audio version consistency (30 November 2026):** The immutable 0.7.30 preview contains a version mismatch: Chrome and the audio payload report 0.7.30, but the tab announcement reports 0.7.29. The local agent correctly rejects such a payload (`CAPTURE_EXTENSION_MISMATCH`). Do not rely on audio capture in this preview. The source-only fix derives the version from the running Chrome manifest, without changing any permissions, consent, or verification checks. Original source fails the new regression; fixed staging passes for 0.7.30 and a hypothetical future version, including child tab grants and action results. A synthetic protocol fixture reproduced the original rejection, accepted matching versions, and still rejected absent audio consent. **175 Python tests, 21 recovery tests and 10 JS suites passed in isolation.** Private staging commit `167bc75adedd409542952262229290e5305c7658`; no corrected public package, no actual audio recording or real Mac installation/rollback test. Existing 0.7.30 downloads and signed production update feed are unchanged.
+
 ## Installation and versions
 
 - [Mac OneClick 0.7.30-beta](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.30-beta.zip) — SHA-256 `8242c1df0602e596d14f223df326030e54c2fdae5ff84e631e88b62f632798ad`.
