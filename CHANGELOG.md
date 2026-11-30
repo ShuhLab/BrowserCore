@@ -1,3 +1,13 @@
+## 0.7.30-beta attended preview — 30 November 2026
+
+- **Visible agent workspace (opt-in):** display an ephemeral virtual cursor/halo for supported browser actions on individually authorized Chrome tabs. No system pointer movement, form-text/password capture or guarantee of remote submission. Extension popup toggles on/off; existing manual takeover remains authoritative.
+- **Optional agent tab grouping:** user-approved Chrome `tabGroups` permission allows only Browser Core-created same-site child tabs in a separate colored group. Existing personal tabs and other origins never join automatically.
+- **Google Flow diagnostic:** read-only classification of visible Flow sign-in/region page states on an approved tab. **Not a VPN, IP routing change or regional restriction bypass.**
+- **Verification:** 175 Python tests, 10 JS suites and 5 isolated Chromium visual tests passed. Real installed owner-Mac UX and rollback acceptance are outstanding.
+- **Publishing:** immutable Mac/Chrome attended preview packages verified on two public HTTPS mirrors; full support and landing copy in 10 locales. Signed auto-updates remain on **0.7.27-beta**, not this version.
+- [User guide and restrictions](docs/visible-workspace-flow-0730.md)
+
+
 ## Unreleased — RC2 installer coordination (source only)
 
 
