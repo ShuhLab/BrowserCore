@@ -1,5 +1,8 @@
 ## Attended 0.7.30 preview — visible browser actions (30 November 2026)
 
+**Known issue — 30 November 2026 (0.7.30 attended preview):** The extension's audio path reports version 0.7.30 while its tab announcement reports 0.7.29. The local agent rejects the mismatched audio payload (`CAPTURE_EXTENSION_MISMATCH`). Do not rely on audio capture in this preview. A private staging source fix now uses the installed manifest version for both; synthetic protocol checks and regression tests pass. No corrected package has been published, real Mac/audio acceptance is pending, and the signed update channel is unchanged. Do not weaken the version or consent check. [Scope and status](visible-workspace-flow-0730.md#known-issue--audio-version-consistency).
+
+
 A separately installed **technical preview**, not the signed production update. Browser Core connects only the user's explicitly allowed Chrome tabs to ChatGPT or Claude. New opt-in virtual cursor marks the element the agent addresses, and optional colored groups collect only tabs created by Browser Core, after owner approval of Chrome `tabGroups`. The Flow feature is a read-only page diagnosis, **not** regional bypass or a VPN.
 
 [Mac 0.7.30](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.30-beta.zip) · [Chrome extension 0.7.30](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.30.zip) · [Setup and test evidence](visible-workspace-flow-0730.md).
