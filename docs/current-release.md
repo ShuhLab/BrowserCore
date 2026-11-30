@@ -1,3 +1,11 @@
+## Attended 0.7.31 beta — auto-access for tabs created by Browser Core
+
+Released as a separate unsigned/unnotarized preview for [Mac](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.31-beta.zip), [Chrome](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.31.zip) and [Linux BYO](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.31-beta.tar.gz). The owner explicitly approves the broad Chrome optional HTTPS host permission once, then new tabs created by an explicit Browser Core `open_tab` command inherit agent access automatically, including across domains. **Manually opened tabs and site-created popups are not auto-attached.** Internal Chrome pages, local hosts, IP literals, HTTP and incognito are excluded.
+
+[Detailed instructions and test limitations](agent-created-auto-access-0731.md). Automated source/installer validation passed; owner-Mac installation, Chrome permission UX and end-to-end rollback require acceptance. This preview includes a source correction for earlier 0.7.30 audio-version mismatch, not a verified live audio fix.
+
+**Default signed automatic-update feed remains 0.7.27-beta**, and public default release metadata still separately lists 0.7.23. Do not describe this attended beta as production.
+
 ## Attended 0.7.30 preview — visible browser actions (30 November 2026)
 
 **Known issue — 30 November 2026 (0.7.30 attended preview):** The extension's audio path reports version 0.7.30 while its tab announcement reports 0.7.29. The local agent rejects the mismatched audio payload (`CAPTURE_EXTENSION_MISMATCH`). Do not rely on audio capture in this preview. A private staging source fix now uses the installed manifest version for both; synthetic protocol checks and regression tests pass. No corrected package has been published, real Mac/audio acceptance is pending, and the signed update channel is unchanged. Do not weaken the version or consent check. [Scope and status](visible-workspace-flow-0730.md#known-issue--audio-version-consistency).
