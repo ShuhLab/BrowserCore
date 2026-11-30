@@ -1,3 +1,12 @@
+## Attended 0.7.30 preview — visible browser actions (30 November 2026)
+
+A separately installed **technical preview**, not the signed production update. Browser Core connects only the user's explicitly allowed Chrome tabs to ChatGPT or Claude. New opt-in virtual cursor marks the element the agent addresses, and optional colored groups collect only tabs created by Browser Core, after owner approval of Chrome `tabGroups`. The Flow feature is a read-only page diagnosis, **not** regional bypass or a VPN.
+
+[Mac 0.7.30](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.30-beta.zip) · [Chrome extension 0.7.30](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.30.zip) · [Setup and test evidence](visible-workspace-flow-0730.md).
+
+**The signed v3 automatic-update feed remains at 0.7.27-beta.** 0.7.30 Mac package is unsigned/unnotarized and has not passed physical Mac install/rollback; real Google Flow generation is not verified. Do not equate this new preview with previously unreleased private RC2 changes.
+
+
 # Current release — 25 November 2026
 
 **Private RC2 source-only QA — 29 November 2026:** Browser Core connects user-authorized Chrome tabs to ChatGPT or Claude for website actions. A private page-summary reliability correction flags omitted descriptive metadata; 157 Python, 21 recovery and 82 JavaScript checks passed on isolated Linux. No new package, permission, tool or production capability. Mac acceptance and full installer rollback remain unverified. [Status, example and FAQ](mac-0729-rc2-preflight-staging.md#29-november-2026--private-rc2-page-summary-reliability-source-only).
