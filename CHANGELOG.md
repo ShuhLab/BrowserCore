@@ -1,3 +1,12 @@
+## 0.7.31-beta — agent-created tabs auto-access (attended preview, 30 November 2026)
+
+- Optional **one-time Chrome HTTPS site consent** plus a separate extension-popup toggle enables Browser Core to automatically attach only tabs explicitly created by the agent, including across public HTTPS domains. A first root tab is still manually shared.
+- Existing manually opened tabs, arbitrary site popups, incognito, IP literals, internal Chrome pages and HTTP sites are never auto-attached; the agent cannot grant itself site permissions.
+- Pause, revoke, global-mode disable, permission removal and reconnection fail closed for dependent child grants. Cross-origin native-bridge scope is validated against the original parent and extension connection.
+- Uses the latest 0.7.30 staging source with corrected manifest-version announcement; real Mac/audio acceptance still pending.
+- **Verification:** 190 Python and 125 JS cases passed, plus 5 isolated Chromium visual tests. Preview artifacts tested on both mirrors. **Production signed v3 remains 0.7.27**.
+- [User setup, security and limitations](docs/agent-created-auto-access-0731.md).
+
 ## 0.7.30-beta attended preview — 30 November 2026
 
 **Known issue — 30 November 2026 (0.7.30 attended preview):** The extension's audio path reports version 0.7.30 while its tab announcement reports 0.7.29. The local agent rejects the mismatched audio payload (`CAPTURE_EXTENSION_MISMATCH`). Do not rely on audio capture in this preview. A private staging source fix now uses the installed manifest version for both; synthetic protocol checks and regression tests pass. No corrected package has been published, real Mac/audio acceptance is pending, and the signed update channel is unchanged. Do not weaken the version or consent check. [Scope and status](docs/visible-workspace-flow-0730.md#known-issue--audio-version-consistency).
