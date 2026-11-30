@@ -1,5 +1,8 @@
 ## 0.7.30-beta attended preview — 30 November 2026
 
+**Known issue — 30 November 2026 (0.7.30 attended preview):** The extension's audio path reports version 0.7.30 while its tab announcement reports 0.7.29. The local agent rejects the mismatched audio payload (`CAPTURE_EXTENSION_MISMATCH`). Do not rely on audio capture in this preview. A private staging source fix now uses the installed manifest version for both; synthetic protocol checks and regression tests pass. No corrected package has been published, real Mac/audio acceptance is pending, and the signed update channel is unchanged. Do not weaken the version or consent check. [Scope and status](docs/visible-workspace-flow-0730.md#known-issue--audio-version-consistency).
+
+
 - **Visible agent workspace (opt-in):** display an ephemeral virtual cursor/halo for supported browser actions on individually authorized Chrome tabs. No system pointer movement, form-text/password capture or guarantee of remote submission. Extension popup toggles on/off; existing manual takeover remains authoritative.
 - **Optional agent tab grouping:** user-approved Chrome `tabGroups` permission allows only Browser Core-created same-site child tabs in a separate colored group. Existing personal tabs and other origins never join automatically.
 - **Google Flow diagnostic:** read-only classification of visible Flow sign-in/region page states on an approved tab. **Not a VPN, IP routing change or regional restriction bypass.**
