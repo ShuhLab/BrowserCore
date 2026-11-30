@@ -1,5 +1,17 @@
 # Browser Core — your browser, under your control
 
+## 30 November 2026 — attended preview 0.7.30: visible browser actions + Google Flow diagnosis
+
+Browser Core connects the Chrome tabs you **explicitly authorize** to ChatGPT or Claude for website actions. The new **0.7.30** attended beta adds an **opt-in virtual cursor** which visually marks agent commands inside those tabs, and optional **🤖 Browser Core** colored grouping for tabs explicitly created by the agent. This does **not** operate the system mouse, show passwords, read unshared tabs, or prove that a website accepted a submission. Groups require a separate Chrome `tabGroups` permission granted by the owner in the extension popup.
+
+Google Flow adds a **read-only availability diagnosis on a separately shared Flow tab**; it does **not** bypass Google's geographic policy, replace a VPN/proxy, change the IP or guarantee generation.
+
+[Mac preview 0.7.30](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.30-beta.zip) · [Chrome extension preview 0.7.30](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.30.zip) · [setup, safety, QA and limitations](docs/visible-workspace-flow-0730.md).
+
+**Version boundaries:** This is a separate **unsigned/unnotarized attended technical preview**, source-tested but **not yet installed or accepted on the owner's Mac**. The production signed automatic updater remains **0.7.27-beta**, and earlier private RC2 reliability corrections are **not implied to be shipped or production-tested** by this independently staged preview. Neither production server nor live payments were changed.
+
+
+
 
 ## 29 November 2026 — private RC2 portal final draft readback
 
