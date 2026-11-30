@@ -2,12 +2,12 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.ShuhLab/browser-core",
   "title": "Browser Core",
-  "description": "Browser MCP: Mac/Chrome 0.7.30 attended visual preview; local/BYO/Cloud, OAuth and human takeover.",
+  "description": "Browser MCP: attended Mac/Chrome 0.7.31 auto-access for agent-created HTTPS tabs with owner consent; OAuth, human handoff.",
   "repository": {
     "url": "https://github.com/ShuhLab/BrowserCore",
     "source": "github"
   },
-  "version": "0.8.4-beta.3",
+  "version": "0.8.4-beta.4",
   "remotes": [
     {
       "type": "streamable-http",
