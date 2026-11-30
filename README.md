@@ -2,6 +2,9 @@
 
 ## 30 November 2026 — attended preview 0.7.30: visible browser actions + Google Flow diagnosis
 
+**Known issue — 30 November 2026 (0.7.30 attended preview):** The extension's audio path reports version 0.7.30 while its tab announcement reports 0.7.29. The local agent rejects the mismatched audio payload (`CAPTURE_EXTENSION_MISMATCH`). Do not rely on audio capture in this preview. A private staging source fix now uses the installed manifest version for both; synthetic protocol checks and regression tests pass. No corrected package has been published, real Mac/audio acceptance is pending, and the signed update channel is unchanged. Do not weaken the version or consent check. [Scope and status](docs/visible-workspace-flow-0730.md#known-issue--audio-version-consistency).
+
+
 Browser Core connects the Chrome tabs you **explicitly authorize** to ChatGPT or Claude for website actions. The new **0.7.30** attended beta adds an **opt-in virtual cursor** which visually marks agent commands inside those tabs, and optional **🤖 Browser Core** colored grouping for tabs explicitly created by the agent. This does **not** operate the system mouse, show passwords, read unshared tabs, or prove that a website accepted a submission. Groups require a separate Chrome `tabGroups` permission granted by the owner in the extension popup.
 
 Google Flow adds a **read-only availability diagnosis on a separately shared Flow tab**; it does **not** bypass Google's geographic policy, replace a VPN/proxy, change the IP or guarantee generation.
