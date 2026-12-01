@@ -1,5 +1,14 @@
 # Browser Core — your browser, under your control
 
+## 1 December 2026 — privacy-safe support diagnostics (source-only staging)
+
+Browser Core connects the Chrome tabs you authorize to ChatGPT or Claude. An audit of its Mac error-reporting workflow identified that **the currently available 0.7.31 preview still opens a raw `agent-errors.log`**, which may expose the macOS account name and potentially sensitive exception text if shared. A user-provided historical log (ending at 0.7.12) showed no obvious secrets but did show local path metadata and old connection/module errors. It **does not** diagnose a new 0.7.31 connection failure.
+
+A private staging patch replaces the raw menu-log view with a **strictly allowlisted, private (0600) support summary**, and logs only exception classes rather than raw traceback/message data. **197 Python tests passed**, including seven new privacy-focused checks. **This patch has not been installed, published as a new binary or pushed to signed auto-update; existing releases are unchanged.**
+
+**Current recommendation:** for Mac connection issues, share only **Browser Core → Сведения о подключении**, not the raw `agent-errors.log`, cookies or `device.json`. [Status, known risk and staging patch](docs/privacy-safe-diagnostics-20261201-staging.md).
+
+
 ## 30 November 2026 — attended preview 0.7.31: automatic access to agent-created tabs
 
 Browser Core lets ChatGPT or Claude act in Chrome tabs the owner authorizes. **New 0.7.31** can attach tabs on **other public HTTPS websites automatically when Browser Core itself explicitly creates them**. The owner must first share one starting tab, then enable **🌐 Автодоступ к новым вкладкам агента** in the extension and approve **Chrome's broad all-HTTPS optional host permission once**. This is a genuine broad technical Chrome permission, but Browser Core's implementation attaches only explicitly agent-created tabs. Tabs opened manually or by unrelated site popups remain unshared.
