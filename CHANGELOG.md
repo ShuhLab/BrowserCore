@@ -1,3 +1,13 @@
+## 0.7.34-beta — attended cross-window and file exchange preview (1 December 2026)
+
+- Direct `transfer_text` / `move_text` across independently authorized Chrome tabs and windows; no global clipboard, no transfer contents in MCP result, verified target value before optional source clear, conflicts reported without automatic retries.
+- Mac menu enables an explicit single-folder file workspace. New `existing_tab_action` operations: `file_status`, `file_list`, `file_read`, `file_write`, `file_copy`, `file_move`, `file_save_tab`, `file_upload`. Bounded size, no overwrite, private receipts, safe path and symlink guard.
+- Small direct HTML file-input selection up to 256 KiB; no claim of server upload success. Video-scale uploads still need user selection.
+- Agent-created tabs open active/foreground and can be grouped in opt-in cyan `🤖 Browser Core` tab group after Chrome permission. No grouping of ordinary user tabs.
+- Staging QA: **232 Python, 143 JavaScript, 8 Chromium DOM checks**, Mac packaging inventory and simulated rollback.
+- **Not installed on the owner's Mac yet**. No production service or signed auto-update feed changes; v3 stays 0.7.27.
+- [Complete scope, safety model, examples and downloads](docs/cross-window-files-0734.md).
+
 ## 0.7.32-beta attended Mac preview — 1 December 2026
 
 - **Startup fix:** worker's initial native Chrome bridge/WebSocket connection no longer waits for Playwright or the proxy. The headless browser starts on demand with bounded timeouts, so the existing-tab mode can remain available even if Playwright fails.
