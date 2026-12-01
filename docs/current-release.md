@@ -1,3 +1,9 @@
+## Optional attended 0.7.34 cross-window and file workspace beta (1 December 2026)
+
+The latest **manual Mac preview** is [BrowserCore-Mac-OneClick-0.7.34-beta.zip](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.34-beta.zip) (SHA-256 `6537e5b4c7981270240ab53eef2fe52deedb21bbc376e74866124f8835ddae9d`). Matching [Chrome extension](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.34.zip) and [Linux BYO](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.34-beta.tar.gz) archives are published and checksum-verified on two mirrors.
+
+Includes verified in-browser text transfer/move between authorized tabs/windows, foreground/cyan agent tab group, and an opt-in single-folder local file workspace controlled from the Mac menu. `file_upload` supports only small files (256 KiB) and verifies local file-input selection, not server-side upload. **Manual installation is required; owner Mac and real external site acceptance not yet verified.** Signed v3 auto-updater remains 0.7.27. [Action examples and permissions](cross-window-files-0734.md).
+
 ## Attended 0.7.32 beta — fixes Mac startup blocked by Playwright
 
 An optional **manual unsigned preview** for [Mac](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.32-beta.zip), [Chrome](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.32.zip) and [Linux BYO](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.32-beta.tar.gz). Initial agent connection and user-shared Chrome tabs no longer wait for the Playwright driver; isolated browser/proxy start only when specifically requested, with safe error categories on failure. The update includes privacy-filtered local support summaries.
