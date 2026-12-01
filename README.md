@@ -52,7 +52,7 @@ Browser Core connects the Chrome tabs you explicitly authorize to ChatGPT or Cla
 
 **Current status: technical beta.** Paid checkout and browser-to-server credential provisioning are not yet enabled. Free beta access is not a promise of unlimited or permanently free Local/BYO usage.
 
-## Latest attended preview: 0.7.28 — P0 reliability + P1 Portal Bridge
+## Historical attended preview: 0.7.28 — P0 reliability + P1 Portal Bridge
 
 **Unreleased Mac 0.7.29 RC2 follow-up (26 November 2026):** Browser Core connects authorized Chrome tabs to ChatGPT or Claude. The private staging installer now asks before switching an existing installation; Later or a failed dialog defers activation, and an unverified post-restart connection no longer reports success. 120 Python tests and seven JS suites passed in isolated fixtures; no new archive, full rollback or real Mac acceptance. [Details and limits](docs/mac-0729-rc2-preflight-staging.md).
 
@@ -94,7 +94,7 @@ The latest **signed automatic-update feed is 0.7.27**. This newer 0.7.28 build i
 
 **0.7.26** introduces delegated same-origin child-tab access, available as a separately installed beta for [Mac](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.26-beta.zip), [Chrome](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.26.zip), and [Linux](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.26-beta.tar.gz). This release requires explicit, per-site browser permission. The owner Mac has not completed real acceptance. **At the time of that preview, the legacy v2 feed offered 0.7.23.**
 
-## Current signed beta releases
+## Signed beta package inventory (legacy v2 desktop packages; see v3 updater below)
 
 | Component | Version | Package |
 |---|---|---|
