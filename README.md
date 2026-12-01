@@ -1,5 +1,16 @@
 # Browser Core — your browser, under your control
 
+## 1 December 2026 — Browser Core 0.7.34: cross-window transfer and owner-approved files
+
+**Attended Mac beta** adds direct in-browser `transfer_text` and `move_text` actions between two independently granted Chrome tabs/windows. The source text remains within the local Chrome extension; password/private fields are rejected, and an uncertain or partially completed move is not retried. Agent-created tabs become active and visible and can join an opt-in cyan `🤖 Browser Core` Chrome tab group; ordinary user tabs remain unchanged.
+
+On the Mac, the menu can create or select a **single owner-approved file-exchange folder**. The worker may list/read/write/copy/move within that folder, save an approved tab's visible text to a file, and select files **up to 256 KiB** in an authorized site's HTML file input. Larger uploads still need the human file picker; selected input is not proof of server-side upload. No arbitrary disk or clipboard access is granted.
+
+[Mac 0.7.34 attended preview](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.34-beta.zip) · [Chrome extension](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.34.zip) · [Linux BYO](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.34-beta.tar.gz) · [User guide and MCP action examples](docs/cross-window-files-0734.md).
+
+**QA:** 232 Python tests, 143 JavaScript tests and 8 real Chromium checks passed in staging. Public archives and checksums were verified on two HTTPS mirrors. **Owner Mac installation and live transfer/file acceptance are still pending.** Manual beta is unsigned; production signed auto-update v3 stays at **0.7.27-beta**. The separate isolated-browser Playwright issue is not fixed by this feature release.
+
+
 ## 1 December 2026 — attended Mac 0.7.32: Chrome worker no longer waits for Playwright
 
 After upgrading the owner's Mac to 0.7.31, launchd reported a running process and the status PID matched, but the worker remained **starting** for 319+ seconds, without a network heartbeat. Startup used to block on Playwright before initializing native Chrome-tab control. That is a plausible cause, not a confirmed on-device trace.
