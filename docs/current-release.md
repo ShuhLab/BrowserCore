@@ -1,3 +1,11 @@
+## Attended 0.7.32 beta — fixes Mac startup blocked by Playwright
+
+An optional **manual unsigned preview** for [Mac](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.32-beta.zip), [Chrome](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.32.zip) and [Linux BYO](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.32-beta.tar.gz). Initial agent connection and user-shared Chrome tabs no longer wait for the Playwright driver; isolated browser/proxy start only when specifically requested, with safe error categories on failure. The update includes privacy-filtered local support summaries.
+
+Verified in isolated automated tests (211 Python, 125 JS, 5 Chromium); **owner Mac physical upgrade/reconnect not yet confirmed**. [Scope and setup](mac-lazy-headless-start-0732.md).
+
+**Production signed automatic updater still offers 0.7.27-beta**. Do not equate this new preview with a validated stable Mac release.
+
 ## Privacy notice for 0.7.31 attended Mac preview (1 December 2026)
 
 The currently published 0.7.31 still opens a **raw error log** from its menu; raw exception messages can contain file paths and potentially secrets. For support, use **Сведения о подключении** instead of uploading raw `agent-errors.log`. A separate **staging-only** fix generates a metadata-only private support summary and logs safe exception class names. It passed 197 Python tests but has **not** been installed or released. [Security status](privacy-safe-diagnostics-20261201-staging.md).
