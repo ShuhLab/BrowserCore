@@ -1,3 +1,7 @@
+## Privacy notice for 0.7.31 attended Mac preview (1 December 2026)
+
+The currently published 0.7.31 still opens a **raw error log** from its menu; raw exception messages can contain file paths and potentially secrets. For support, use **Сведения о подключении** instead of uploading raw `agent-errors.log`. A separate **staging-only** fix generates a metadata-only private support summary and logs safe exception class names. It passed 197 Python tests but has **not** been installed or released. [Security status](privacy-safe-diagnostics-20261201-staging.md).
+
 ## Attended 0.7.31 beta — auto-access for tabs created by Browser Core
 
 Released as a separate unsigned/unnotarized preview for [Mac](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.31-beta.zip), [Chrome](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.31.zip) and [Linux BYO](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.31-beta.tar.gz). The owner explicitly approves the broad Chrome optional HTTPS host permission once, then new tabs created by an explicit Browser Core `open_tab` command inherit agent access automatically, including across domains. **Manually opened tabs and site-created popups are not auto-attached.** Internal Chrome pages, local hosts, IP literals, HTTP and incognito are excluded.
