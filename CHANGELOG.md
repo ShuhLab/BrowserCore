@@ -1,3 +1,11 @@
+## Unreleased — privacy-safe Mac support summaries (staging, 1 December 2026)
+
+- Existing attended 0.7.31 may open **unfiltered raw Python stderr** from its menu; do not share raw logs until inspected.
+- Private staging now produces a 0600 safe support summary from **fixed allowlisted status fields only**, and avoids raw supervisor/launcher/asyncio exception messages or launchctl stderr.
+- Historic local logs are not automatically deleted, signed updates remain at 0.7.27, and no new installer is published.
+- **197 Python tests passed** on isolated staging Linux, including seven new privacy regression tests.
+- [Read what changed and what has not shipped](docs/privacy-safe-diagnostics-20261201-staging.md).
+
 ## 0.7.31-beta — agent-created tabs auto-access (attended preview, 30 November 2026)
 
 - Optional **one-time Chrome HTTPS site consent** plus a separate extension-popup toggle enables Browser Core to automatically attach only tabs explicitly created by the agent, including across public HTTPS domains. A first root tab is still manually shared.
