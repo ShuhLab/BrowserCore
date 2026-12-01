@@ -1,3 +1,12 @@
+## 0.7.32-beta attended Mac preview — 1 December 2026
+
+- **Startup fix:** worker's initial native Chrome bridge/WebSocket connection no longer waits for Playwright or the proxy. The headless browser starts on demand with bounded timeouts, so the existing-tab mode can remain available even if Playwright fails.
+- **Diagnostics:** allowlisted headless-engine state, private support report rather than raw `agent-errors.log`, exception class names without raw content.
+- **Preserves:** previous 0.7.31 explicit Chrome HTTPS grant for agent-created tabs, manual takeover, consent and login separation.
+- **Automated QA:** 211 Python, 125 JS and 5 Chromium checks passed. Mac installer inventory, previous-version update and rollback fixtures verified. Linux Playwright-on-demand started and stopped in isolation.
+- **Release:** manually installed unsigned beta only; no signed auto-update, no live Mac acceptance yet. Signed v3 remains 0.7.27.
+- [Mac download and release notes](docs/mac-lazy-headless-start-0732.md).
+
 ## Unreleased — privacy-safe Mac support summaries (staging, 1 December 2026)
 
 - Existing attended 0.7.31 may open **unfiltered raw Python stderr** from its menu; do not share raw logs until inspected.
