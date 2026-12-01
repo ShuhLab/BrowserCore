@@ -1,5 +1,16 @@
 # Browser Core — your browser, under your control
 
+## 1 December 2026 — attended Mac 0.7.32: Chrome worker no longer waits for Playwright
+
+After upgrading the owner's Mac to 0.7.31, launchd reported a running process and the status PID matched, but the worker remained **starting** for 319+ seconds, without a network heartbeat. Startup used to block on Playwright before initializing native Chrome-tab control. That is a plausible cause, not a confirmed on-device trace.
+
+A separate **0.7.32 attended beta** defers the Playwright driver and local proxy until an isolated browser or web fetch is requested. The user-shared Chrome bridge can connect independently, even if Playwright fails. It also includes private metadata-only support diagnostics instead of displaying raw stderr logs. All existing user grants and pairing are designed to remain intact. **211 Python, 125 JS and 5 isolated Chromium checks passed**; real owner-Mac installation and reconnect are still to be verified.
+
+[Mac 0.7.32 download](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.32-beta.zip) · [Chrome 0.7.32](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.32.zip) · [Linux BYO 0.7.32](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.32-beta.tar.gz) · [Release guide and limitations](docs/mac-lazy-headless-start-0732.md).
+
+**Version boundaries:** This is an unsigned/unnotarized manual beta, not production. The signed automatic-update feed remains at **0.7.27-beta**; the live hosted MCP service has not changed. The 0.7.32 Mac's actual connection status must be checked after attended installation.
+
+
 ## 1 December 2026 — privacy-safe support diagnostics (source-only staging)
 
 Browser Core connects the Chrome tabs you authorize to ChatGPT or Claude. An audit of its Mac error-reporting workflow identified that **the currently available 0.7.31 preview still opens a raw `agent-errors.log`**, which may expose the macOS account name and potentially sensitive exception text if shared. A user-provided historical log (ending at 0.7.12) showed no obvious secrets but did show local path metadata and old connection/module errors. It **does not** diagnose a new 0.7.31 connection failure.
