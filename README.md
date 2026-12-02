@@ -1,5 +1,14 @@
 # Browser Core — your browser, under your control
 
+## 2 December 2026 — One-click Chrome access, 0.7.35 attended beta
+
+The Chrome extension now has one primary button: **🔓 Разрешить Browser Core — без звука**. One user click requests Chrome's optional HTTPS and tab-group permissions, grants **only the exact selected tab** and automatically enables access to HTTPS tabs that Browser Core creates itself. The virtual cursor and cyan **🤖 Browser Core** group are enabled; manually opened tabs are still not shared automatically. Audio capture and Mac file folders require separate owner consent. Pause, human takeover and revoke remain visible; advanced toggles are collapsed.
+
+[Mac 0.7.35 installer](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.35-beta.zip) · [Chrome 0.7.35 extension](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.35.zip) · [Permissions and security guide](docs/one-click-grants-0735.md).
+
+QA: 237 Python tests passed on a complete rerun, 158 JavaScript tests across twelve suites, and real Chromium popup layout checks. **The beta has not yet been installed or confirmed on the owner's Mac.** Published packages and SHA-256 manifests were verified on two public download mirrors. The Mac app is unsigned/unnotarized, the production signed updater remains at 0.7.27-beta, and the known macOS 13 isolated Playwright error is separate.
+
+
 ## 1 December 2026 — Browser Core 0.7.34: cross-window transfer and owner-approved files
 
 **Attended Mac beta** adds direct in-browser `transfer_text` and `move_text` actions between two independently granted Chrome tabs/windows. The source text remains within the local Chrome extension; password/private fields are rejected, and an uncertain or partially completed move is not retried. Agent-created tabs become active and visible and can join an opt-in cyan `🤖 Browser Core` Chrome tab group; ordinary user tabs remain unchanged.
