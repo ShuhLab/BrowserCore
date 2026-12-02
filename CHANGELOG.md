@@ -1,3 +1,13 @@
+## 0.7.35-beta — one-button Chrome tab permissions (2 December 2026)
+
+- Replace the multi-toggle onboarding path with **🔓 Разрешить Browser Core — без звука**: one trusted popup click requests optional Chrome HTTPS and `tabGroups` permissions and grants only the current tab.
+- Agent-created HTTPS tabs on new sites inherit the root's consent automatically and are opened visible/active in an optional cyan group. User-opened tabs never auto-grant.
+- Virtual cursor and eligible same-site restoration automatically enabled for newly permitted roots. Old per-site, grouping and visual switches are in collapsed advanced settings.
+- No audio auto-connection, local-file access without an owner's separate folder grant, clipboard scraping or permission bypass; human takeover and revocation remain explicit.
+- Permission prompt denial, selected tab ID/URL changes, unsafe sender and storage errors fail closed. Existing authorized tab upgrades preserve their previously granted children.
+- Staging QA: **237 Python and 158 JavaScript checks**, plus Chromium popup layout smoke. Packages mirror/checksum verified. Manual unsigned Mac beta only, no live Mac acceptance yet; signed v3 updater still 0.7.27-beta.
+- [Complete scope, consent model and downloads](docs/one-click-grants-0735.md).
+
 ## 0.7.34-beta — attended cross-window and file exchange preview (1 December 2026)
 
 - Direct `transfer_text` / `move_text` across independently authorized Chrome tabs and windows; no global clipboard, no transfer contents in MCP result, verified target value before optional source clear, conflicts reported without automatic retries.
