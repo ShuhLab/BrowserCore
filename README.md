@@ -1,5 +1,16 @@
 # Browser Core — your browser, under your control
 
+## 2 December 2026 — Browser Core 0.7.36 speed preview
+
+Browser Core 0.7.36 introduces faster Chrome workflows without removing safety checks: **`batch_draft`** fills 2–12 observed form fields in one call with a final all-fields readback; **`click_snapshot`** and **`scroll_snapshot`** combine an action and refreshed DOM observation; and the local worker handles up to four independent-tab WebSocket jobs concurrently while preserving each tab's own operation ordering and durable receipts.
+
+**Measured in isolated Chromium QA:** ten draft fields took around 4.65 s with sequential verification and around 1.25 s with the batch path (**~3.7× faster inside the page**). Synthetic MCP status responses were **16.6× smaller**; the optimized compact response is already deployed on the hosted control plane. **This is not a verified 10–15× acceleration for arbitrary end-to-end tasks.** A repeatable scenario on the owner's updated Mac is required.
+
+[Mac 0.7.36 attended beta](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.36-beta.zip) · [Chrome extension 0.7.36](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.36.zip) · [Linux BYO preview](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.36-beta.tar.gz) · [Fast-workflow guide with commands](docs/fast-browser-workflows-0736.md).
+
+**Boundary:** Manual unsigned/unnotarized preview; **no Mac installation confirmed**. Signed v3 auto-update remains 0.7.27-beta. The macOS 13 isolated Playwright session issue is tracked separately. Browser passwords, cookies, OTP, tab-audio and unrestricted filesystem access remain protected; `click_snapshot` cannot submit forms.
+
+
 ## 2 December 2026 — One-click Chrome access, 0.7.35 attended beta
 
 The Chrome extension now has one primary button: **🔓 Разрешить Browser Core — без звука**. One user click requests Chrome's optional HTTPS and tab-group permissions, grants **only the exact selected tab** and automatically enables access to HTTPS tabs that Browser Core creates itself. The virtual cursor and cyan **🤖 Browser Core** group are enabled; manually opened tabs are still not shared automatically. Audio capture and Mac file folders require separate owner consent. Pause, human takeover and revoke remain visible; advanced toggles are collapsed.
