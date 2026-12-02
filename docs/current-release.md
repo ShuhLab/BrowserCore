@@ -1,3 +1,9 @@
+## 0.7.35 attended beta — one-click Chrome access (2 December 2026)
+
+New optional manual preview: [Mac OneClick 0.7.35](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.35-beta.zip), [Chrome extension 0.7.35](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.35.zip), and [Linux BYO](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.35-beta.tar.gz). The Chrome popup's one **🔓 Разрешить Browser Core — без звука** action grants only the selected tab and agent-created HTTPS tabs; sound remains separate. It enables the virtual cursor and cyan agent-created tab group and moves five granular switches into advanced settings. Browser-granted all-HTTPS permission is required for cross-origin agent-created tabs; owner-opened tabs do not inherit access. Complete details: [one-click scope, install, security and QA](one-click-grants-0735.md).
+
+SHA-256 Mac `774603cd9c4bf32355c451fa15eec0fa1cb0d7dd612e83b5bb51bc67ca42542b`; Chrome `2ff7be44642218070874e2ba63c8f97107dd38cf57f6e38bce204e5cde3c1b20`. Both public mirrors verified. **No live Mac installation confirmation; not a signed stable release.** Signed auto-update remains 0.7.27; separate Mac Playwright issue remains open.
+
 ## Optional attended 0.7.34 cross-window and file workspace beta (1 December 2026)
 
 The latest **manual Mac preview** is [BrowserCore-Mac-OneClick-0.7.34-beta.zip](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.34-beta.zip) (SHA-256 `6537e5b4c7981270240ab53eef2fe52deedb21bbc376e74866124f8835ddae9d`). Matching [Chrome extension](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.34.zip) and [Linux BYO](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.34-beta.tar.gz) archives are published and checksum-verified on two mirrors.
