@@ -1,3 +1,13 @@
+## 0.7.36-beta — verified draft batching and faster Chrome workflow (2 December 2026)
+
+- **`existing_tab_action(action="batch_draft")`**: 2–12 previously observed, draft-only fill/select/focus/scroll operations in one MCP request. Short per-field provisional checks plus one final 500 ms readback across all fields. Requires a snapshot of the same document within 90 seconds; no clicks, submissions, payments, OTP or arbitrary JS.
+- **`click_snapshot` / `scroll_snapshot`**: action and updated DOM returned together. No automatic form submission; unknown/partial result cannot be replayed automatically.
+- **WebSocket worker**: up to four independent-tab jobs at once, with explicit per-tab serialization, safe transport failure handling and bounded shutdown.
+- **Hosted MCP server deployed separately**: compact `execution_status` retains all verified live sessions plus up to eight recent inactive sessions. Synthetic 202-session response compressed by 16.6×. MCP descriptions now recommend fast actions only when both worker and extension are at least 0.7.36.
+- **QA:** 253 Python tests, 168 JavaScript tests, and real Chromium benchmark on 10 draft fields around 4.7 s old / 1.25 s new, with async reversion and implicit submission blocked. Installer/rollback fixture directly from 0.7.32 passed.
+- **No universal 10–15× claim.** End-to-end owner Mac acceptance is still pending; Mac release unsigned/unnotarized, signed auto-update v3 unchanged.
+- [Complete command examples, safety constraints and benchmark scope](docs/fast-browser-workflows-0736.md).
+
 ## 0.7.35-beta — one-button Chrome tab permissions (2 December 2026)
 
 - Replace the multi-toggle onboarding path with **🔓 Разрешить Browser Core — без звука**: one trusted popup click requests optional Chrome HTTPS and `tabGroups` permissions and grants only the current tab.
