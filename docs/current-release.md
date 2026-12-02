@@ -1,3 +1,11 @@
+## 0.7.36 attended speed beta (2 December 2026)
+
+[Mac OneClick 0.7.36](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.36-beta.zip), [Chrome 0.7.36](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.36.zip), and [Linux BYO](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.36-beta.tar.gz) are available as manually installed previews.
+
+The new worker handles four independent-tab commands concurrently, and the extension adds **`batch_draft`**, **`click_snapshot`** and **`scroll_snapshot`** for fewer MCP round trips. Ten draft fields were approximately 3.7× faster on-page in isolated Chromium QA (not a universal task-speed claim). The hosted control plane now returns compact `execution_status` results while preserving all verified live sessions. [Full instructions and measured performance](fast-browser-workflows-0736.md).
+
+Mac archive SHA-256 `6f4d5bcb377dfc87cb94b722c506478e763f2991931e01b25138c82ebb8243b4`; Chrome SHA-256 `c359ba098737f1c66e84303829aa498e665da366144085a52f99d6a536a2dda9`. Both HTTPS mirrors verified. **Owner Mac installation not yet validated.** Signed automatic updater v3 stays at 0.7.27; isolated Playwright on macOS 13 is a separate open issue.
+
 ## 0.7.35 attended beta — one-click Chrome access (2 December 2026)
 
 New optional manual preview: [Mac OneClick 0.7.35](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.35-beta.zip), [Chrome extension 0.7.35](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.35.zip), and [Linux BYO](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.35-beta.tar.gz). The Chrome popup's one **🔓 Разрешить Browser Core — без звука** action grants only the selected tab and agent-created HTTPS tabs; sound remains separate. It enables the virtual cursor and cyan agent-created tab group and moves five granular switches into advanced settings. Browser-granted all-HTTPS permission is required for cross-origin agent-created tabs; owner-opened tabs do not inherit access. Complete details: [one-click scope, install, security and QA](one-click-grants-0735.md).
