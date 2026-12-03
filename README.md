@@ -1,5 +1,17 @@
 # Browser Core — your browser, under your control
 
+## 3 December 2026 — Mac 0.7.38 / Windows standalone 0.8.6 attended beta
+
+[Mac OneClick 0.7.38](https://m2g.pro/browser-core/downloads/BrowserCore-Mac-OneClick-0.7.38-beta.zip) · [Chrome extension 0.7.38](https://m2g.pro/browser-core/downloads/BrowserCore-Extension-0.7.38.zip) · [Windows standalone 0.8.6](https://m2g.pro/browser-core/downloads/BrowserCore-Windows-Standalone-0.8.6-beta.zip)
+
+- Agent-created tab grants persist across permitted HTTPS redirects; ordinary user tabs remain explicitly scoped. Wider popup and DOM-dialog handling.
+- Mac experimental native file picker: observed upload control, user-approved folder, scoped Accessibility permission, verified selection in the same document. No file bytes over MCP.
+- Windows standalone: observed upload controls and Chromium file chooser with a local approved folder; **not** native automation of normal Chrome/Edge or Explorer dialogs.
+- Shared draft recipes: authenticated server catalog deployed, opt-in contributions of standardized field types only, live DOM matching and verified draft-only replay. No raw page URLs, field values or files in shared recipes. This is not universal self-learning.
+- QA: 75 targeted JavaScript permission tests and 30 Python tests, including a real Chromium 16 MiB file-selection test; both download mirrors checked. Physical macOS Accessibility and Windows acceptance remain pending. Website upload completion is separate from file selection.
+- Manual unsigned beta; signed automatic update remains 0.7.27. No new Linux package in this release.
+
+
 ## 2 December 2026 — Browser Core 0.7.36 speed preview
 
 Browser Core 0.7.36 introduces faster Chrome workflows without removing safety checks: **`batch_draft`** fills 2–12 observed form fields in one call with a final all-fields readback; **`click_snapshot`** and **`scroll_snapshot`** combine an action and refreshed DOM observation; and the local worker handles up to four independent-tab WebSocket jobs concurrently while preserving each tab's own operation ordering and durable receipts.
