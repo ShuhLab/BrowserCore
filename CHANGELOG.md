@@ -1,3 +1,15 @@
+## 3 December 2026 — Mac 0.7.38 / Windows standalone 0.8.6 attended beta
+
+[Mac OneClick 0.7.38](https://m2g.pro/browser-core/downloads/BrowserCore-Mac-OneClick-0.7.38-beta.zip) · [Chrome extension 0.7.38](https://m2g.pro/browser-core/downloads/BrowserCore-Extension-0.7.38.zip) · [Windows standalone 0.8.6](https://m2g.pro/browser-core/downloads/BrowserCore-Windows-Standalone-0.8.6-beta.zip)
+
+- Agent-created tab grants persist across permitted HTTPS redirects; ordinary user tabs remain explicitly scoped. Wider popup and DOM-dialog handling.
+- Mac experimental native file picker: observed upload control, user-approved folder, scoped Accessibility permission, verified selection in the same document. No file bytes over MCP.
+- Windows standalone: observed upload controls and Chromium file chooser with a local approved folder; **not** native automation of normal Chrome/Edge or Explorer dialogs.
+- Shared draft recipes: authenticated server catalog deployed, opt-in contributions of standardized field types only, live DOM matching and verified draft-only replay. No raw page URLs, field values or files in shared recipes. This is not universal self-learning.
+- QA: 75 targeted JavaScript permission tests and 30 Python tests, including a real Chromium 16 MiB file-selection test; both download mirrors checked. Physical macOS Accessibility and Windows acceptance remain pending. Website upload completion is separate from file selection.
+- Manual unsigned beta; signed automatic update remains 0.7.27. No new Linux package in this release.
+
+
 ## 0.7.36-beta — verified draft batching and faster Chrome workflow (2 December 2026)
 
 - **`existing_tab_action(action="batch_draft")`**: 2–12 previously observed, draft-only fill/select/focus/scroll operations in one MCP request. Short per-field provisional checks plus one final 500 ms readback across all fields. Requires a snapshot of the same document within 90 seconds; no clicks, submissions, payments, OTP or arbitrary JS.
