@@ -1,10 +1,10 @@
 {
   "release_status": "technical_beta",
   "server_version": "0.8.4-beta",
-  "agent_version": "0.7.23-beta",
-  "linux_agent_version": "0.7.23-beta",
-  "extension_version": "0.7.23",
-  "windows_package_version": "0.8.5-beta",
+  "agent_version": "0.7.48-beta",
+  "linux_agent_version": "0.7.48-beta",
+  "extension_version": "0.7.48",
+  "windows_package_version": "0.8.7-beta",
   "autoupdate": {
     "channel": "beta",
     "manifest_url": "https://browser.m2g.pro/downloads/browsercore-beta-updates-v2.json",
@@ -13,34 +13,53 @@
     "macos_linux": true,
     "windows": false,
     "bootstrap_required": true,
-    "note": "Signed beta v2 feed provides 0.7.23; installation on Mac 0.7.22 is deferred if shared tabs or sessions are active. Persistent grant recovery requires installed compatible extension. Full Chrome restart restoration may need additional user consent."
+    "note": "Signed v2 remains 0.7.23-beta; signed v3 remains 0.7.41-beta. Current 0.7.48 packages are manual unsigned beta previews, not signed unattended updates.",
+    "signed_v3_version": "0.7.41-beta"
   },
   "payments_enabled": false,
   "secret_handoff_enabled": true,
   "artifacts": [
     {
-      "filename": "BrowserCore-Mac-OneClick-0.7.23-beta.zip",
-      "url": "https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.23-beta.zip",
-      "sha256": "9edd83029ec5c80fcfe4b10d824e774ab7b994599bb3ecce715ba1b711c672c9",
-      "size_bytes": 449782
+      "filename": "BrowserCore-Mac-OneClick-0.7.48-beta.zip",
+      "url": "https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.48-beta.zip",
+      "sha256": "b7aa60c889e25bff98eb3cd5b00eb68165f3f25fd84f41e4c3b5a5052d97985a",
+      "size_bytes": 826445
     },
     {
-      "filename": "BrowserCore-Linux-BYO-0.7.23-beta.tar.gz",
-      "url": "https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.23-beta.tar.gz",
-      "sha256": "ea8dbd2d507f1b1eadd2ac5841148f129f71c2c5356fb000f21120f8f4cd0744",
-      "size_bytes": 69971
+      "filename": "BrowserCore-Linux-BYO-0.7.48-beta.tar.gz",
+      "url": "https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.48-beta.tar.gz",
+      "sha256": "ed02e966f22319942bff9c9b82aa719dfb832bc72dd8ef72f2d94da0b5cef3b1",
+      "size_bytes": 118291
     },
     {
-      "filename": "BrowserCore-Windows-Standalone-0.8.5-beta.zip",
-      "url": "https://browser.m2g.pro/downloads/BrowserCore-Windows-Standalone-0.8.5-beta.zip",
-      "sha256": "9884d0d81f835cfadff39eec1cca4ea7dd90459acf4ba1abefe69ad9cd8db51d",
-      "size_bytes": 74735
+      "filename": "BrowserCore-Windows-Standalone-0.8.7-beta.zip",
+      "url": "https://browser.m2g.pro/downloads/BrowserCore-Windows-Standalone-0.8.7-beta.zip",
+      "sha256": "dd3fe79dc05de3fa0149348905fdb7ccfeb9f273cab39c5070e6d98980daf68f",
+      "size_bytes": 133866
     },
     {
-      "filename": "BrowserCore-Extension-0.7.23.zip",
-      "url": "https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.23.zip",
-      "sha256": "5ec9fb77cf55510573cc14e0dde225dbb54780e59052d75d685853c9d2dc7e5a",
-      "size_bytes": 41087
+      "filename": "BrowserCore-Extension-0.7.48.zip",
+      "url": "https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.48.zip",
+      "sha256": "a2e04019e81e3f1d025a7cd71a967bb9c11fdb303b7de3b6fbe9e663f898ab15",
+      "size_bytes": 79533
     }
-  ]
+  ],
+  "distribution": "manual_attended_preview",
+  "release_date": "2026-12-06",
+  "features": [
+    "local_file_stream_upload",
+    "tracked_download_to_approved_folder",
+    "standalone_playwright_download_upload",
+    "cross_window_text_transfer",
+    "custom_playlist_controls",
+    "owner_scoped_tabs"
+  ],
+  "acceptance": {
+    "mac_owner_report": "new file workflow confirmed working by owner",
+    "chromium_isolated_file_cycle_bytes": 271152614,
+    "standalone_playwright_cycle_bytes": 16777216,
+    "windows_device_acceptance": "pending",
+    "linux_package_device_acceptance": "pending",
+    "site_upload_confirmation": "separate"
+  }
 }
