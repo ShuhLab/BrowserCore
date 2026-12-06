@@ -1,3 +1,19 @@
+## 6 December 2026 — Browser Core 0.7.48 / Windows standalone 0.8.7
+
+**New: download → approved local folder → upload in another authorized tab, without repeated system dialogs.** Large files are transferred locally through Native Messaging; file contents do not pass through MCP. Chrome tracks completed downloads and the local agent verifies the saved file. The standalone app uses Playwright for both directions.
+
+[Mac 0.7.48](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.48-beta.zip) · [Extension 0.7.48](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.48.zip) · [Linux 0.7.48](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.48-beta.tar.gz) · [Windows standalone 0.8.7](https://browser.m2g.pro/downloads/BrowserCore-Windows-Standalone-0.8.7-beta.zip) · [Release manifest](https://browser.m2g.pro/downloads/browser-core-release.json).
+
+The owner confirmed the new file workflow on Mac. Real isolated Chromium: 271 MB, matching SHA-256, one file-selection event; standalone Playwright: 16 MiB. 108 Python and 8 download-tracker tests passed. Windows/Linux package device acceptance remains pending; Windows is a separate Chromium application, not attachment to ordinary Chrome/Edge. This is a manual unsigned beta. Signed v2 remains 0.7.23-beta and signed v3 remains 0.7.41-beta. File selection is not proof of completed website upload or publication.
+
+**Setup:** update both agent and extension, approve the folder and tab, grant downloads permission, and for ordinary site buttons configure the browser once not to ask for a save location. The streamed upload path does not require the macOS picker or Accessibility permission. No fixed 256 KiB streamed-upload cap; practical browser/site/OS limits apply. Use `file_download`, `file_download_status` and `file_upload`; never replay an uncertain operation.
+
+[Full setup, action examples and boundaries](file-workflows-0748.md).
+
+---
+
+**Historical release notes below:** older version numbers, tests and limitations describe their dated releases, not the current 0.7.48 preview.
+
 ## 3 December 2026 — Mac 0.7.38 / Windows standalone 0.8.6 attended beta
 
 [Mac OneClick 0.7.38](https://m2g.pro/browser-core/downloads/BrowserCore-Mac-OneClick-0.7.38-beta.zip) · [Chrome extension 0.7.38](https://m2g.pro/browser-core/downloads/BrowserCore-Extension-0.7.38.zip) · [Windows standalone 0.8.6](https://m2g.pro/browser-core/downloads/BrowserCore-Windows-Standalone-0.8.6-beta.zip)
