@@ -1,0 +1,206 @@
+{
+  "document_type": "publication_brief",
+  "schema_version": 1,
+  "campaign": "m2g-connect-public-beta",
+  "product": "M2G Connect",
+  "version": "0.4.5.12",
+  "language": "ru",
+  "timezone": "Europe/Moscow",
+  "status": "brief_published_runtime_handoff_unconfirmed",
+  "runtime_submission": {
+    "acknowledged": false,
+    "receipt_recorded": false,
+    "schedule_created": false
+  },
+  "links": {
+    "primary": "https://github.com/ShuhLab/BrowserCore/blob/main/docs/m2g-connect/README.ru.md",
+    "download": "https://match2go.tech/m2g-connect/pilot-c7aa1cd4f798e3f11f7c1f8fa8694a25f4d63cac1d5cbe13/releases/m2g-connect-0.4.5.12.zip",
+    "release_notes": "https://github.com/ShuhLab/BrowserCore/blob/main/docs/m2g-connect/release-0.4.5.12.md",
+    "replace_primary_only_after_http_200_and_content_check": true
+  },
+  "cadence": {
+    "type": "recommendation",
+    "topic_interval_hours": 48,
+    "topics_per_cycle": 1,
+    "preserve_other_campaigns": true,
+    "repeat_completed_topics": false,
+    "start_at": null
+  },
+  "authorization": {
+    "owner_requested_publication": true,
+    "additional_final_approval_queue_requested": false,
+    "scope": "Only the named M2G/Match2Go project accounts, with current platform authorization."
+  },
+  "deduplication": {
+    "key_template": "m2g-connect:{version}:{platform}:{topic_id}",
+    "one_post_per_platform_topic": true,
+    "check_published_and_scheduled_before_submit": true,
+    "resolve_uncertain_result_before_retry": true
+  },
+  "formats": {
+    "video": {
+      "aspect_ratio": "9:16",
+      "duration_seconds_min": 20,
+      "duration_seconds_max": 30,
+      "first_topic_target_seconds": 24,
+      "style": "comic",
+      "readable_russian_text": true,
+      "voiceover": false,
+      "tts": false,
+      "music": "light, original or appropriately licensed",
+      "record_music_source_and_usage_rights": true
+    },
+    "static": {
+      "aspect_ratio": "4:5",
+      "style": "comic",
+      "readable_russian_text": true
+    },
+    "threads": {
+      "format": "short_russian_text_with_verified_instruction_link"
+    }
+  },
+  "editorial": {
+    "tone": "neutral_explanatory",
+    "product_status": "public_beta",
+    "initial_contact_allowance": 50,
+    "first_unique_telegram_open_cost": 1,
+    "repeat_same_telegram_open_cost": 0,
+    "seller_verification": "persistent_12_character_code_in_one_own_active_listing_and_manual_review",
+    "seller_publication_requires_consent": true,
+    "seller_can_revoke": true,
+    "commercial_checkout_claims": false,
+    "purchase_calls_to_action": false,
+    "price_promises": false,
+    "platform_rule_bypass_claims": false,
+    "bulk_repetitive_posting": false,
+    "official_avito_affiliation_claim": false,
+    "avito_telegram_message_bridge_claim": false,
+    "real_seller_verification_marker_in_media": false
+  },
+  "targets": [
+    {
+      "platform": "instagram",
+      "public_handle": "@shuh.lab",
+      "formats_in_priority_order": ["reels_9_16", "static_4_5"],
+      "state": "pending_media_and_current_authorization_check"
+    },
+    {
+      "platform": "threads",
+      "public_handle": "@shuh.lab",
+      "format": "short_text",
+      "state": "check_initial_post_managed_by_separate_executor",
+      "initial_topic": "01-telegram-button"
+    },
+    {
+      "platform": "tiktok",
+      "public_handle": "@match2go",
+      "format": "video_9_16",
+      "state": "pending_media_and_current_authorization_check"
+    },
+    {
+      "platform": "youtube",
+      "public_channel_url": "https://www.youtube.com/channel/UC4x_L65-9P8dVQY-bA6zZcQ",
+      "format": "shorts_9_16",
+      "state": "pending_media_and_current_authorization_check"
+    },
+    {
+      "platform": "pinterest",
+      "public_handle": "andreyguliy",
+      "format": "static_4_5",
+      "board": {
+        "required_title": "M2G Connect — Telegram на Авито",
+        "creation_confirmed": false,
+        "public_url": null,
+        "historical_boards_allowed": false
+      },
+      "state": "pending_media_and_dedicated_board"
+    }
+  ],
+  "blocked_or_unconfigured_platforms": [
+    {
+      "platform": "linkedin",
+      "state": "blocked",
+      "reason": "Project profile is linked publicly, but an available publication method is not confirmed."
+    },
+    {
+      "platform": "facebook",
+      "state": "blocked",
+      "reason": "A corresponding project channel is not confirmed."
+    },
+    {
+      "platform": "x",
+      "state": "blocked",
+      "reason": "A corresponding project channel is not confirmed."
+    },
+    {
+      "platform": "telegram",
+      "state": "blocked",
+      "reason": "A corresponding project broadcast channel is not confirmed."
+    }
+  ],
+  "excluded_scope": [
+    "science_or_education_youtube_channels",
+    "rutube",
+    "other_owner_projects",
+    "pinterest_historical_boards"
+  ],
+  "topics": [
+    {
+      "id": "01-telegram-button",
+      "title": "Как появляется кнопка Telegram",
+      "message": "Telegram виден в блоке объявления у подключённого, подтверждённого продавца с согласием.",
+      "assets": {"state": "in_preparation", "image_url": null, "video_url": null}
+    },
+    {
+      "id": "02-seller-confirmation",
+      "title": "Одно объявление для подтверждения",
+      "message": "Постоянный код из 12 букв и цифр размещается в одном своём активном объявлении, если правила Авито допускают; публичная ссылка отправляется на ручное одобрение.",
+      "assets": {"state": "required", "image_url": null, "video_url": null}
+    },
+    {
+      "id": "03-buyer-balance",
+      "title": "50 стартовых контактов и бесплатные повторы",
+      "message": "Первое открытие уникального Telegram расходует один контакт; повторное открытие того же Telegram бесплатно.",
+      "assets": {"state": "required", "image_url": null, "video_url": null}
+    },
+    {
+      "id": "04-consent-revoke",
+      "title": "Согласие и отзыв публикации",
+      "message": "Продавец сам разрешает публикацию своего Telegram и может её отозвать.",
+      "assets": {"state": "required", "image_url": null, "video_url": null}
+    },
+    {
+      "id": "05-local-chrome",
+      "title": "Обычный Chrome на своём компьютере",
+      "message": "Используется подключение, на котором открывается Авито. ZIP устанавливается и обновляется вручную; виртуальная машина не обязательна.",
+      "assets": {"state": "required", "image_url": null, "video_url": null}
+    },
+    {
+      "id": "06-own-active-listings",
+      "title": "Синхронизация своих активных объявлений",
+      "message": "Расширение синхронизирует загруженные карточки из раздела собственных активных объявлений. Прокрутка загружает остальные карточки.",
+      "assets": {"state": "required", "image_url": null, "video_url": null}
+    },
+    {
+      "id": "07-faq-scope",
+      "title": "FAQ: независимый проект и контактная функция",
+      "message": "M2G Connect не является официальным продуктом Авито. Продавец проходит ручную модерацию. Пересылка сообщений Авито ↔ Telegram+ относится к отдельной интеграции.",
+      "assets": {"state": "required", "image_url": null, "video_url": null}
+    }
+  ],
+  "preflight": [
+    "verify_current_authorization_and_target_project_account",
+    "check_existing_and_scheduled_posts_for_dedup_key",
+    "check_quota_and_preserve_other_campaigns",
+    "verify_media_format_text_duration_and_music_rights",
+    "verify_primary_link_is_available_and_has_expected_content"
+  ],
+  "receipt_policy": {
+    "published_requires": ["real_post_id", "public_permalink", "platform_readback"],
+    "scheduled_requires": ["real_schedule_record", "scheduled_at", "scheduler_readback"],
+    "blocked_requires": ["concrete_reason"],
+    "publish_private_connection_ids_or_keys": false,
+    "local_file_or_media_upload_is_not_a_published_post": true
+  },
+  "public_receipts": []
+}
