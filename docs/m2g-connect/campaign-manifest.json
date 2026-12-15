@@ -10,7 +10,8 @@
   "runtime_submission": {
     "acknowledged": false,
     "receipt_recorded": false,
-    "schedule_created": false
+    "schedule_created": false,
+    "scope": "recurring_seven_topic_campaign"
   },
   "links": {
     "primary": "https://github.com/ShuhLab/BrowserCore/blob/main/docs/m2g-connect/README.ru.md",
@@ -79,29 +80,48 @@
   },
   "targets": [
     {
+      "platform": "facebook",
+      "public_page_url": "https://www.facebook.com/388998675185013",
+      "format": "static_comic_or_documentation_video",
+      "state": "configured_in_primary_publisher_topic_01_submission_in_progress",
+      "existing_queue_publication_confirmed": true,
+      "topic_01_receipt_pending": true
+    },
+    {
       "platform": "instagram",
       "public_handle": "@shuh.lab",
-      "formats_in_priority_order": ["reels_9_16", "static_4_5"],
-      "state": "pending_media_and_current_authorization_check"
+      "formats_in_priority_order": [
+        "reels_9_16",
+        "static_4_5"
+      ],
+      "state": "configured_in_primary_publisher_topic_01_published",
+      "completed_topics": [
+        "01-telegram-button"
+      ]
     },
     {
       "platform": "threads",
       "public_handle": "@shuh.lab",
       "format": "short_text",
-      "state": "check_initial_post_managed_by_separate_executor",
-      "initial_topic": "01-telegram-button"
+      "state": "blocked_primary_publisher_connection_required",
+      "last_attempt": {
+        "provider": "metricool",
+        "state": "blocked",
+        "reason": "quota_exhausted",
+        "published": false
+      }
     },
     {
       "platform": "tiktok",
       "public_handle": "@match2go",
       "format": "video_9_16",
-      "state": "pending_media_and_current_authorization_check"
+      "state": "blocked_direct_post_approval_and_public_access_required"
     },
     {
       "platform": "youtube",
       "public_channel_url": "https://www.youtube.com/channel/UC4x_L65-9P8dVQY-bA6zZcQ",
       "format": "shorts_9_16",
-      "state": "pending_media_and_current_authorization_check"
+      "state": "blocked_primary_publisher_reauthentication_required"
     },
     {
       "platform": "pinterest",
@@ -113,7 +133,7 @@
         "public_url": null,
         "historical_boards_allowed": false
       },
-      "state": "pending_media_and_dedicated_board"
+      "state": "blocked_primary_publisher_connection_and_dedicated_board_required"
     }
   ],
   "blocked_or_unconfigured_platforms": [
@@ -123,22 +143,15 @@
       "reason": "Project profile is linked publicly, but an available publication method is not confirmed."
     },
     {
-      "platform": "facebook",
-      "state": "blocked",
-      "reason": "A corresponding project channel is not confirmed."
-    },
-    {
       "platform": "x",
+      "public_handle": "@ShuhLab",
       "state": "blocked",
-      "reason": "A corresponding project channel is not confirmed."
-    },
-    {
-      "platform": "telegram",
-      "state": "blocked",
-      "reason": "A corresponding project broadcast channel is not confirmed."
+      "reason": "Agreed paid API access is required."
     }
   ],
   "excluded_scope": [
+    "telegram",
+    "vk",
     "science_or_education_youtube_channels",
     "rutube",
     "other_owner_projects",
@@ -149,43 +162,89 @@
       "id": "01-telegram-button",
       "title": "Как появляется кнопка Telegram",
       "message": "Telegram виден в блоке объявления у подключённого, подтверждённого продавца с согласием.",
-      "assets": {"state": "in_preparation", "image_url": null, "video_url": null}
+      "assets": {
+        "state": "public_urls_verified",
+        "image_url": "https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/comic-0.4.5.12.png",
+        "image_sha256": "a95ad5541043cabc2b6901e43c4cdef5425f6194a85db3b6d72da674b6904bcc",
+        "image_size_bytes": 2281635,
+        "image_width": 1122,
+        "image_height": 1402,
+        "video_url": "https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/intro-0.4.5.12.mp4",
+        "video_sha256": "032d034af51d009a061edf9e62cf40f45a94f7c0832efd5a36780a264ba16b62",
+        "video_size_bytes": 4145138,
+        "video_duration_seconds": 24,
+        "video_width": 1080,
+        "video_height": 1920,
+        "video_fps": 30,
+        "video_codecs": [
+          "H.264",
+          "AAC"
+        ],
+        "voiceover": false,
+        "tts": false,
+        "music_origin": "original_synthesis_without_external_samples",
+        "raw_https_download_and_sha256_verified": true
+      }
     },
     {
       "id": "02-seller-confirmation",
       "title": "Одно объявление для подтверждения",
       "message": "Постоянный код из 12 букв и цифр размещается в одном своём активном объявлении, если правила Авито допускают; публичная ссылка отправляется на ручное одобрение.",
-      "assets": {"state": "required", "image_url": null, "video_url": null}
+      "assets": {
+        "state": "required",
+        "image_url": null,
+        "video_url": null
+      }
     },
     {
       "id": "03-buyer-balance",
       "title": "50 стартовых контактов и бесплатные повторы",
       "message": "Первое открытие уникального Telegram расходует один контакт; повторное открытие того же Telegram бесплатно.",
-      "assets": {"state": "required", "image_url": null, "video_url": null}
+      "assets": {
+        "state": "required",
+        "image_url": null,
+        "video_url": null
+      }
     },
     {
       "id": "04-consent-revoke",
       "title": "Согласие и отзыв публикации",
       "message": "Продавец сам разрешает публикацию своего Telegram и может её отозвать.",
-      "assets": {"state": "required", "image_url": null, "video_url": null}
+      "assets": {
+        "state": "required",
+        "image_url": null,
+        "video_url": null
+      }
     },
     {
       "id": "05-local-chrome",
       "title": "Обычный Chrome на своём компьютере",
       "message": "Используется подключение, на котором открывается Авито. ZIP устанавливается и обновляется вручную; виртуальная машина не обязательна.",
-      "assets": {"state": "required", "image_url": null, "video_url": null}
+      "assets": {
+        "state": "required",
+        "image_url": null,
+        "video_url": null
+      }
     },
     {
       "id": "06-own-active-listings",
       "title": "Синхронизация своих активных объявлений",
       "message": "Расширение синхронизирует загруженные карточки из раздела собственных активных объявлений. Прокрутка загружает остальные карточки.",
-      "assets": {"state": "required", "image_url": null, "video_url": null}
+      "assets": {
+        "state": "required",
+        "image_url": null,
+        "video_url": null
+      }
     },
     {
       "id": "07-faq-scope",
       "title": "FAQ: независимый проект и контактная функция",
       "message": "M2G Connect не является официальным продуктом Авито. Продавец проходит ручную модерацию. Пересылка сообщений Авито ↔ Telegram+ относится к отдельной интеграции.",
-      "assets": {"state": "required", "image_url": null, "video_url": null}
+      "assets": {
+        "state": "required",
+        "image_url": null,
+        "video_url": null
+      }
     }
   ],
   "preflight": [
@@ -196,11 +255,39 @@
     "verify_primary_link_is_available_and_has_expected_content"
   ],
   "receipt_policy": {
-    "published_requires": ["real_post_id", "public_permalink", "platform_readback"],
-    "scheduled_requires": ["real_schedule_record", "scheduled_at", "scheduler_readback"],
-    "blocked_requires": ["concrete_reason"],
+    "published_requires": [
+      "real_post_id",
+      "public_permalink",
+      "platform_readback"
+    ],
+    "scheduled_requires": [
+      "real_schedule_record",
+      "scheduled_at",
+      "scheduler_readback"
+    ],
+    "blocked_requires": [
+      "concrete_reason"
+    ],
     "publish_private_connection_ids_or_keys": false,
     "local_file_or_media_upload_is_not_a_published_post": true
   },
-  "public_receipts": []
+  "public_receipts": [
+    {
+      "platform": "instagram",
+      "topic_id": "01-telegram-button",
+      "dedup_key": "m2g-connect:0.4.5.12:instagram:01-telegram-button",
+      "status": "published",
+      "post_id": "17972468793197397",
+      "permalink": "https://www.instagram.com/p/Dg-6uX0DvfD/",
+      "verification": "platform_readback_reported_by_publishing_executor",
+      "is_ai_generated": true
+    }
+  ],
+  "execution": {
+    "primary_service_url": "https://m2g.pro/monitor/publishing/",
+    "primary_service": "our_publisher",
+    "metricool_role": "cross_check_only",
+    "automatic_third_party_fallback": false,
+    "alternative_route_requires_explicit_selection_and_current_access_check": true
+  }
 }
