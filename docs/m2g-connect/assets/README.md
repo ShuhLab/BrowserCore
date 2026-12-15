@@ -1,6 +1,12 @@
 # M2G Connect 0.4.5.12 — documentation demo
 
-[24-second vertical video](intro-0.4.5.12.mp4) · [Russian comic](comic-0.4.5.12.png) · [Checksums](SHA256SUMS)
+## Direct downloads / Скачать
+
+[Download MP4](https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/intro-0.4.5.12.mp4) · [Скачать ролик MP4](https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/intro-0.4.5.12.mp4)
+
+[Download PNG](https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/comic-0.4.5.12.png) · [Скачать комикс PNG](https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/comic-0.4.5.12.png)
+
+[Checksums / Контрольные суммы](SHA256SUMS)
 
 These are explanatory media for the M2G Connect public beta. The Chrome extension download is listed in the [product guide](../README.md).
 
