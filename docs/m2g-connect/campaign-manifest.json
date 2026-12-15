@@ -14,10 +14,14 @@
     "scope": "recurring_seven_topic_campaign"
   },
   "links": {
-    "primary": "https://github.com/ShuhLab/BrowserCore/blob/main/docs/m2g-connect/README.ru.md",
-    "download": "https://match2go.tech/m2g-connect/pilot-c7aa1cd4f798e3f11f7c1f8fa8694a25f4d63cac1d5cbe13/releases/m2g-connect-0.4.5.12.zip",
+    "primary": "https://m2g.pro/connect/",
+    "download": "https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip",
     "release_notes": "https://github.com/ShuhLab/BrowserCore/blob/main/docs/m2g-connect/release-0.4.5.12.md",
-    "replace_primary_only_after_http_200_and_content_check": true
+    "replace_primary_only_after_http_200_and_content_check": true,
+    "instructions_ru": "https://github.com/ShuhLab/BrowserCore/blob/main/docs/m2g-connect/README.ru.md",
+    "download_mirror": "https://match2go.tech/m2g-connect/pilot-c7aa1cd4f798e3f11f7c1f8fa8694a25f4d63cac1d5cbe13/releases/m2g-connect-0.4.5.12.zip",
+    "primary_verified_http_status": 200,
+    "primary_content_verified": true
   },
   "cadence": {
     "type": "recommendation",
@@ -83,9 +87,14 @@
       "platform": "facebook",
       "public_page_url": "https://www.facebook.com/388998675185013",
       "format": "static_comic_or_documentation_video",
-      "state": "configured_in_primary_publisher_topic_01_submission_in_progress",
+      "state": "blocked_topic_01_video_quality_motion_revision_required",
       "existing_queue_publication_confirmed": true,
-      "topic_01_receipt_pending": true
+      "topic_01_receipt_pending": true,
+      "last_attempt": {
+        "state": "blocked",
+        "reason": "publisher_quality_gate_requires_substantial_motion",
+        "published": false
+      }
     },
     {
       "platform": "instagram",
@@ -183,7 +192,9 @@
         "voiceover": false,
         "tts": false,
         "music_origin": "original_synthesis_without_external_samples",
-        "raw_https_download_and_sha256_verified": true
+        "raw_https_download_and_sha256_verified": true,
+        "video_publication_state": "blocked_quality_gate_motion_revision_required",
+        "video_replacement_state": "in_preparation"
       }
     },
     {

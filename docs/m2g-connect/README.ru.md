@@ -4,7 +4,7 @@
 
 M2G Connect — отдельное расширение Chrome. Оно добавляет кнопку **Telegram** в блок контактов объявления, если продавец подтвердил свой профиль и разрешил публиковать свой Telegram.
 
-**[Скачать 0.4.5.12](https://match2go.tech/m2g-connect/pilot-c7aa1cd4f798e3f11f7c1f8fa8694a25f4d63cac1d5cbe13/releases/m2g-connect-0.4.5.12.zip)** · **[English guide](README.md)** · **[Изменения и проверка версии](release-0.4.5.12.md)**
+**[Страница проекта](https://m2g.pro/connect/)** · **[Скачать 0.4.5.12](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip)** · **[English guide](README.md)** · **[Изменения и проверка версии](release-0.4.5.12.md)**
 
 Расширение работает в обычном Chrome на вашем компьютере. Browser Core и виртуальная машина для этого не обязательны. Используйте подключение, при котором Авито открывается нормально.
 
@@ -32,7 +32,7 @@ M2G Connect — отдельное расширение Chrome. Оно доба�
 
 ## Установка
 
-1. [Скачайте ZIP](https://match2go.tech/m2g-connect/pilot-c7aa1cd4f798e3f11f7c1f8fa8694a25f4d63cac1d5cbe13/releases/m2g-connect-0.4.5.12.zip) и распакуйте в постоянную папку.
+1. [Скачайте ZIP](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip) и распакуйте в постоянную папку.
 2. Откройте `chrome://extensions` и включите **«Режим разработчика»**.
 3. Нажмите **«Загрузить распакованное расширение»** и выберите папку с `manifest.json`.
 4. Откройте M2G Connect и обновите нужную вкладку Авито.

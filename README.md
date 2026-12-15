@@ -4,7 +4,7 @@
 
 **M2G Connect 0.4.5.12 public beta** is a separate Chrome extension that displays a consenting, verified Avito seller's Telegram contact in the listing's contact block. Buyers start with 50 contacts; repeat openings are free. Seller settings are collapsed by default.
 
-[Guide and setup](docs/m2g-connect/README.md) · [Инструкция на русском](docs/m2g-connect/README.ru.md) · [Download extension 0.4.5.12](https://match2go.tech/m2g-connect/pilot-c7aa1cd4f798e3f11f7c1f8fa8694a25f4d63cac1d5cbe13/releases/m2g-connect-0.4.5.12.zip). M2G Connect uses its own version numbers and manual installation; Browser Core releases continue below.
+[M2G Connect website](https://m2g.pro/connect/) · [Guide and setup](docs/m2g-connect/README.md) · [Инструкция на русском](docs/m2g-connect/README.ru.md) · [Download extension 0.4.5.12](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip). M2G Connect uses its own version numbers and manual installation; Browser Core releases continue below.
 
 ## 6 December 2026 — Browser Core 0.7.48 / Windows standalone 0.8.7
 

@@ -12,4 +12,6 @@
 
 The package includes the product page, CSS/JavaScript, a preview image, the existing public extension ZIP, deployment instructions, an installer and local validation records. The FAQ states explicitly that no separate paid contact pack has been published for this public beta.
 
-Read `DEPLOYMENT.md` inside the package before installation. Publishing this archive does not deploy the site; deployment and public URL availability are verified separately. Production secrets, browser profiles and backend databases are absent.
+**The site is now deployed:** [m2g.pro/connect](https://m2g.pro/connect/). The [applied deployment receipt](../../deployment.md) records the six public HTTP/checksum checks and the applied main-site integration in Russian and English, project data, robots.txt and sitemap.
+
+Read `DEPLOYMENT.md` inside the package before using the installer elsewhere. The archive's `UNAPPLIED-main-site-changes.md` reflects its build-time state; those changes have since been applied and verified. This immutable package is retained byte-for-byte. Production secrets, browser profiles and backend databases are absent.

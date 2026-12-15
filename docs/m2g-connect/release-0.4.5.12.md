@@ -1,5 +1,6 @@
 # M2G Connect 0.4.5.12
 
+**Product:** [m2g.pro/connect](https://m2g.pro/connect/)  
 **Status:** public beta  
 **Setup:** [English](README.md) · [Русский](README.ru.md)
 
@@ -25,7 +26,7 @@ This is the M2G Connect Chrome extension release. Browser Core has its own versi
 | SHA-256 | `39cf646b194c087147704c2176adfd2d34fa244ed758c9ad1d976ed1b8d264e0` |
 | Installation/update | Manual unpacked Chrome extension |
 
-[Download ZIP](https://match2go.tech/m2g-connect/pilot-c7aa1cd4f798e3f11f7c1f8fa8694a25f4d63cac1d5cbe13/releases/m2g-connect-0.4.5.12.zip) · [SHA256SUMS](SHA256SUMS) · [Machine-readable metadata](release-0.4.5.12.json)
+[Download ZIP](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip) · [Download mirror](https://match2go.tech/m2g-connect/pilot-c7aa1cd4f798e3f11f7c1f8fa8694a25f4d63cac1d5cbe13/releases/m2g-connect-0.4.5.12.zip) · [SHA256SUMS](SHA256SUMS) · [Machine-readable metadata](release-0.4.5.12.json)
 
 ## Validation
 
@@ -42,3 +43,7 @@ The Telegram destination page remained loading during that VM check; successful 
 Seller approval uses manual moderation. Additional listing IDs are seller-scoped reports from the extension, rather than independent server checks of every Avito page. This release publishes Telegram contacts; Avito ↔ Telegram+ message forwarding is a separate integration. Automatic installation of ZIP updates is not provided.
 
 The public beta offers the starting contact allowance. The implementation supports code redemption, but paid contact packs are not yet listed for public checkout.
+
+## Public site deployment
+
+The product page and primary archive are live at [m2g.pro/connect](https://m2g.pro/connect/). See the [applied deployment receipt](deployment.md) for verified HTTP responses, checksums and main-site integration.
