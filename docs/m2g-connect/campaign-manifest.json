@@ -156,11 +156,25 @@
       "public_handle": "@ShuhLab",
       "state": "blocked",
       "reason": "Agreed paid API access is required."
+    },
+    {
+      "platform": "telegram",
+      "state": "blocked",
+      "reason": "The target official project channel is not configured in our Publisher.",
+      "published": false,
+      "after_connection": "Use only the owner's public project channels.",
+      "personal_chats_allowed": false
+    },
+    {
+      "platform": "vk",
+      "state": "blocked",
+      "reason": "The target official project channel is not configured in our Publisher.",
+      "published": false,
+      "after_connection": "Use only the owner's public project channels.",
+      "personal_chats_allowed": false
     }
   ],
   "excluded_scope": [
-    "telegram",
-    "vk",
     "science_or_education_youtube_channels",
     "rutube",
     "other_owner_projects",
