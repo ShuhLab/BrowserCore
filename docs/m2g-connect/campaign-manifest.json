@@ -6,12 +6,20 @@
   "version": "0.4.5.12",
   "language": "ru",
   "timezone": "Europe/Moscow",
-  "status": "brief_published_runtime_handoff_unconfirmed",
+  "status": "project_registered_some_platforms_published",
   "runtime_submission": {
-    "acknowledged": false,
-    "receipt_recorded": false,
+    "acknowledged": true,
+    "receipt_recorded": true,
     "schedule_created": false,
-    "scope": "recurring_seven_topic_campaign"
+    "scope": "project_catalog",
+    "project_id": "connect",
+    "project_name": "M2G Connect",
+    "topics_registered": 7,
+    "claim_limits_registered": true,
+    "canonical_link_registered": true,
+    "catalog_export_verified": true,
+    "runtime_state_verified": true,
+    "recurring_seven_topic_schedule_created": false
   },
   "links": {
     "primary": "https://m2g.pro/connect/",
@@ -21,7 +29,8 @@
     "instructions_ru": "https://github.com/ShuhLab/BrowserCore/blob/main/docs/m2g-connect/README.ru.md",
     "download_mirror": "https://match2go.tech/m2g-connect/pilot-c7aa1cd4f798e3f11f7c1f8fa8694a25f4d63cac1d5cbe13/releases/m2g-connect-0.4.5.12.zip",
     "primary_verified_http_status": 200,
-    "primary_content_verified": true
+    "primary_content_verified": true,
+    "comic_page": "https://m2g.pro/connect/comic/"
   },
   "cadence": {
     "type": "recommendation",
@@ -40,7 +49,11 @@
     "key_template": "m2g-connect:{version}:{platform}:{topic_id}",
     "one_post_per_platform_topic": true,
     "check_published_and_scheduled_before_submit": true,
-    "resolve_uncertain_result_before_retry": true
+    "resolve_uncertain_result_before_retry": true,
+    "completed_statuses": [
+      "published",
+      "published_ui_verified"
+    ]
   },
   "formats": {
     "video": {
@@ -87,13 +100,23 @@
       "platform": "facebook",
       "public_page_url": "https://www.facebook.com/388998675185013",
       "format": "static_comic_or_documentation_video",
-      "state": "configured_in_primary_publisher_awaiting_animated_topic_01_submission",
+      "state": "topic_01_published_in_primary_publisher",
       "existing_queue_publication_confirmed": true,
-      "topic_01_receipt_pending": true,
+      "topic_01_receipt_pending": false,
+      "topic_01_scheduled_at": "2026-12-15T21:19:35+00:00",
+      "completed_topics": [
+        "01-telegram-button"
+      ],
+      "previous_attempts": [
+        {
+          "state": "blocked",
+          "reason": "publisher_quality_gate_requires_substantial_motion",
+          "published": false
+        }
+      ],
       "last_attempt": {
-        "state": "blocked",
-        "reason": "publisher_quality_gate_requires_substantial_motion",
-        "published": false
+        "state": "published",
+        "error_code": null
       }
     },
     {
@@ -112,50 +135,77 @@
       "platform": "threads",
       "public_handle": "@shuh.lab",
       "format": "short_text",
-      "state": "blocked_primary_publisher_connection_required",
+      "state": "blocked_native_web_manual_dialog_pending",
       "last_attempt": {
         "provider": "metricool",
         "state": "blocked",
         "reason": "quota_exhausted",
         "published": false
-      }
+      },
+      "primary_publisher_state": "connection_required",
+      "native_web_published": false
     },
     {
       "platform": "tiktok",
       "public_handle": "@match2go",
       "format": "video_9_16",
-      "state": "blocked_direct_post_approval_and_public_access_required"
+      "state": "blocked_native_web_logged_out",
+      "primary_publisher_state": "direct_post_approval_and_public_access_required"
     },
     {
       "platform": "youtube",
       "public_channel_url": "https://www.youtube.com/channel/UC4x_L65-9P8dVQY-bA6zZcQ",
       "format": "shorts_9_16",
-      "state": "blocked_primary_publisher_reauthentication_required"
+      "state": "blocked_google_authorization_pending"
     },
     {
       "platform": "pinterest",
       "public_handle": "andreyguliy",
       "format": "static_4_5",
       "board": {
-        "required_title": "M2G Connect — Telegram на Авито",
-        "creation_confirmed": false,
+        "title": "M2G — сервисы и инструменты",
+        "creation_confirmed": true,
+        "visibility": "public",
+        "readback_confirmed": true,
         "public_url": null,
         "historical_boards_allowed": false
       },
-      "state": "blocked_primary_publisher_connection_and_dedicated_board_required"
+      "state": "board_created_pin_import_unconfirmed",
+      "native_owner_logged_in": true,
+      "pin_published": false,
+      "last_attempt": {
+        "route": "native_save_from_url",
+        "source_url": "https://m2g.pro/connect/comic/",
+        "state": "unconfirmed",
+        "reason": "The final HTML page import left an empty field without an attached media preview, image candidates or an error.",
+        "publish_button_pressed": false,
+        "pin_draft_created": false,
+        "pin_id": null,
+        "permalink": null
+      },
+      "publication_status": "not_published"
+    },
+    {
+      "platform": "linkedin",
+      "public_activity_url": "https://www.linkedin.com/in/shuh-lab-2b26a0448/recent-activity/all/",
+      "state": "topic_01_published_ui_verified",
+      "completed_topics": [
+        "01-telegram-button"
+      ],
+      "route": "native_web",
+      "direct_permalink_captured": false,
+      "dedup_completed": true,
+      "do_not_republish_completed_topics": true
     }
   ],
   "blocked_or_unconfigured_platforms": [
     {
-      "platform": "linkedin",
-      "state": "blocked",
-      "reason": "Project profile is linked publicly, but an available publication method is not confirmed."
-    },
-    {
       "platform": "x",
       "public_handle": "@ShuhLab",
       "state": "blocked",
-      "reason": "Agreed paid API access is required."
+      "reason": "Our automatic Publisher requires agreed paid API access. The native web route currently needs a new origin access grant; no post is confirmed.",
+      "native_web_route_state": "new_origin_access_grant_required",
+      "published": false
     },
     {
       "platform": "telegram",
@@ -187,7 +237,7 @@
       "message": "Telegram виден в блоке объявления у подключённого, подтверждённого продавца с согласием.",
       "assets": {
         "state": "public_urls_verified",
-        "image_url": "https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/comic-0.4.5.12.png",
+        "image_url": "https://m2g.pro/connect/media/comic-0.4.5.12.png",
         "image_sha256": "a95ad5541043cabc2b6901e43c4cdef5425f6194a85db3b6d72da674b6904bcc",
         "image_size_bytes": 2281635,
         "image_width": 1122,
@@ -207,7 +257,7 @@
         "tts": false,
         "music_origin": "original_synthesis_without_external_samples",
         "raw_https_download_and_sha256_verified": true,
-        "video_publication_state": "ready_for_platform_submission_not_published",
+        "video_publication_state": "published_on_facebook",
         "video_replacement_state": "published_as_documentation_asset",
         "previous_videos": [
           {
@@ -226,7 +276,11 @@
           "minimum_required": 11,
           "scope": "prepublication_motion_validator"
         },
-        "git_blob_sha": "eb5f844557dc9abbed5f7ea2757d82324a9b25f7"
+        "git_blob_sha": "eb5f844557dc9abbed5f7ea2757d82324a9b25f7",
+        "image_source_url": "https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/comic-0.4.5.12.png",
+        "image_page_url": "https://m2g.pro/connect/comic/",
+        "website_image_http_status": 200,
+        "website_image_sha256_verified": true
       }
     },
     {
@@ -312,7 +366,12 @@
       "concrete_reason"
     ],
     "publish_private_connection_ids_or_keys": false,
-    "local_file_or_media_upload_is_not_a_published_post": true
+    "local_file_or_media_upload_is_not_a_published_post": true,
+    "published_ui_verified_requires": [
+      "native_ui_publication_confirmation",
+      "owner_activity_feed_readback"
+    ],
+    "published_ui_verified_limitations": "A direct post ID and permalink have not been captured; record null and the observed activity page, and do not invent identifiers."
   },
   "public_receipts": [
     {
@@ -323,7 +382,33 @@
       "post_id": "17972468793197397",
       "permalink": "https://www.instagram.com/p/Dg-6uX0DvfD/",
       "verification": "platform_readback_reported_by_publishing_executor",
-      "is_ai_generated": true
+      "is_ai_generated": true,
+      "dedup_completed": true
+    },
+    {
+      "platform": "facebook",
+      "topic_id": "01-telegram-button",
+      "dedup_key": "m2g-connect:0.4.5.12:facebook:01-telegram-button",
+      "status": "published",
+      "post_id": "953912507688139",
+      "permalink": "https://www.facebook.com/reel/953912507688139",
+      "verification": "primary_publisher_state_api_readback",
+      "checked_at": "2026-12-15T21:21:46Z",
+      "error_code": null,
+      "dedup_completed": true
+    },
+    {
+      "platform": "linkedin",
+      "topic_id": "01-telegram-button",
+      "dedup_key": "m2g-connect:0.4.5.12:linkedin:01-telegram-button",
+      "status": "published_ui_verified",
+      "post_id": null,
+      "permalink": null,
+      "activity_url": "https://www.linkedin.com/in/shuh-lab-2b26a0448/recent-activity/all/",
+      "verification": "native_ui_publication_and_owner_activity_feed_readback",
+      "identifier_capture_complete": false,
+      "do_not_republish_to_capture_permalink": true,
+      "dedup_completed": true
     }
   ],
   "execution": {
@@ -332,5 +417,13 @@
     "metricool_role": "cross_check_only",
     "automatic_third_party_fallback": false,
     "alternative_route_requires_explicit_selection_and_current_access_check": true
-  }
+  },
+  "media_upload": {
+    "state": "uploaded_to_primary_publisher",
+    "asset_id": "6a511af9891517f9cceb9c958ee0487627ec3d6f10c3212ae636b0b0b4a5cb6c",
+    "route": "standard_admin_upload_api",
+    "http_status": 200,
+    "sha256": "6a511af9891517f9cceb9c958ee0487627ec3d6f10c3212ae636b0b0b4a5cb6c"
+  },
+  "pending_jobs": []
 }

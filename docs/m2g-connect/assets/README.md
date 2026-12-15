@@ -4,9 +4,11 @@
 
 [Download animated MP4](https://raw.githubusercontent.com/ShuhLab/BrowserCore/da30c1658953e190d991de1180ccac87df08dd79/docs/m2g-connect/assets/intro-animated-0.4.5.12.mp4) · [Скачать анимированный MP4](https://raw.githubusercontent.com/ShuhLab/BrowserCore/da30c1658953e190d991de1180ccac87df08dd79/docs/m2g-connect/assets/intro-animated-0.4.5.12.mp4)
 
-The animated version passed the pre-publication motion check: 26 of 47 sampled pairs showed significant change, with 11 required. It remains a media asset until a platform returns a verified publication receipt.
+The animated version passed the pre-publication motion check: 26 of 47 sampled pairs showed significant change, with 11 required. The animated video is [published as a Facebook Reel](https://www.facebook.com/reel/953912507688139), confirmed by the primary Publisher's state API. Other platforms have separate publication states in the campaign manifest.
 
 ## Comic / Комикс
+
+[Open the comic page / Открыть страницу комикса](https://m2g.pro/connect/comic/) · [PNG on m2g.pro](https://m2g.pro/connect/media/comic-0.4.5.12.png)
 
 [Download PNG](https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/comic-0.4.5.12.png) · [Скачать комикс PNG](https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/comic-0.4.5.12.png)
 
