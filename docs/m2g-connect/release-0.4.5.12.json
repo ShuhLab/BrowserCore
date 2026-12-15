@@ -1,0 +1,27 @@
+{
+  "product": "M2G Connect",
+  "version": "0.4.5.12",
+  "status": "public-beta",
+  "distribution": "manual-unpacked-chrome-extension",
+  "artifacts": [
+    {
+      "filename": "m2g-connect-0.4.5.12.zip",
+      "url": "https://match2go.tech/m2g-connect/pilot-c7aa1cd4f798e3f11f7c1f8fa8694a25f4d63cac1d5cbe13/releases/m2g-connect-0.4.5.12.zip",
+      "size_bytes": 40128,
+      "sha256": "39cf646b194c087147704c2176adfd2d34fa244ed758c9ad1d976ed1b8d264e0",
+      "manifest_version": "0.4.5.12",
+      "extension_file_count": 14
+    }
+  ],
+  "verification": {
+    "backend_integration_tests": 21,
+    "node_worker_tests": 14,
+    "offline_dom_checks": 18,
+    "live_listing_ids_synced": 6,
+    "live_telegram_control_visible": true,
+    "live_telegram_destination_tab_created": true,
+    "live_telegram_chat_load_confirmed": false,
+    "first_contact_balance": [50, 49],
+    "repeat_contact_balance": [49, 49]
+  }
+}
