@@ -170,20 +170,40 @@
         "public_url": null,
         "historical_boards_allowed": false
       },
-      "state": "board_created_pin_import_unconfirmed",
+      "state": "board_created_png_download_requires_foreground",
       "native_owner_logged_in": true,
       "pin_published": false,
       "last_attempt": {
-        "route": "native_save_from_url",
-        "source_url": "https://m2g.pro/connect/comic/",
-        "state": "unconfirmed",
-        "reason": "The final HTML page import left an empty field without an attached media preview, image candidates or an error.",
+        "route": "native_file_download_then_upload",
+        "source_page_url": "https://m2g.pro/connect/comic/",
+        "control_label": "Скачать комикс PNG",
+        "state": "blocked",
+        "error_code": "DOWNLOAD_SOURCE_NOT_FOREGROUND",
+        "retry_same_action": false,
+        "download_id": null,
+        "pin_upload_started": false,
         "publish_button_pressed": false,
-        "pin_draft_created": false,
         "pin_id": null,
         "permalink": null
       },
-      "publication_status": "not_published"
+      "publication_status": "not_published",
+      "previous_attempts": [
+        {
+          "route": "native_save_from_url",
+          "source_url": "https://m2g.pro/connect/comic/",
+          "state": "unconfirmed",
+          "reason": "The final HTML page import left an empty field without an attached media preview, image candidates or an error.",
+          "publish_button_pressed": false,
+          "pin_draft_created": false,
+          "pin_id": null,
+          "permalink": null
+        }
+      ],
+      "runtime_state": "BOARD_CREATED_PNG_DOWNLOAD_REQUIRES_FOREGROUND",
+      "source_png_public_ready": true,
+      "source_png_url": "https://m2g.pro/connect/media/comic-0.4.5.12.png",
+      "resume_requires_user_action": "Bring the existing Chrome tab at https://m2g.pro/connect/comic/ to the foreground before continuing through the native file download/upload flow.",
+      "retry_without_changed_user_state": false
     },
     {
       "platform": "linkedin",
