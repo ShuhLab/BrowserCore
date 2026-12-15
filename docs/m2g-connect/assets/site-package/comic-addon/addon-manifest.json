@@ -1,0 +1,18 @@
+{
+  "canonical": "https://m2g.pro/connect/comic/",
+  "image_source": "https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/comic-0.4.5.12.png",
+  "files": {
+    "comic/comic.css": {
+      "bytes": 3624,
+      "sha256": "aef77b860b284bf9b6445edaf13ea62c52031372e9c6f2b14f7faf3f0732e3a9"
+    },
+    "comic/index.html": {
+      "bytes": 4858,
+      "sha256": "4a4c4a63de9c547867c686259100b6ea33a591b4097ef9711fa692ee94180c34"
+    },
+    "media/comic-0.4.5.12.png": {
+      "bytes": 2281635,
+      "sha256": "a95ad5541043cabc2b6901e43c4cdef5425f6194a85db3b6d72da674b6904bcc"
+    }
+  }
+}

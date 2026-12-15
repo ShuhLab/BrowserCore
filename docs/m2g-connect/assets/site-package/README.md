@@ -15,3 +15,7 @@ The package includes the product page, CSS/JavaScript, a preview image, the exis
 **The site is now deployed:** [m2g.pro/connect](https://m2g.pro/connect/). The [applied deployment receipt](../../deployment.md) records the six public HTTP/checksum checks and the applied main-site integration in Russian and English, project data, robots.txt and sitemap.
 
 Read `DEPLOYMENT.md` inside the package before using the installer elsewhere. The archive's `UNAPPLIED-main-site-changes.md` reflects its build-time state; those changes have since been applied and verified. This immutable package is retained byte-for-byte. Production secrets, browser profiles and backend databases are absent.
+
+## Subsequent comic addon
+
+The [comic page](https://m2g.pro/connect/comic/) was deployed after this immutable package. [Source and verified hashes](comic-addon/README.md) are recorded separately. The original installer replaces the whole Connect directory; include the addon in any future full-site deployment to preserve that page. The existing PNG is referenced by its immutable source URL and SHA-256, without duplication.

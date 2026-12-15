@@ -42,6 +42,20 @@ The main-site change was backed up before applying it, and the generator rebuild
 
 The immutable archive includes `UNAPPLIED-main-site-changes.md`, written when the package was prepared. That filename records the build-time state. The main-site changes were subsequently applied and checked as recorded above; the archive has not been rewritten to change its history.
 
+## Subsequent comic-page deployment
+
+The [comic page](https://m2g.pro/connect/comic/) is also deployed. Its three files returned HTTP 200 with matching byte lengths and SHA-256 values:
+
+| Public URL | Bytes | SHA-256 |
+|---|---:|---|
+| [Comic page](https://m2g.pro/connect/comic/) | 4858 | `4a4c4a63de9c547867c686259100b6ea33a591b4097ef9711fa692ee94180c34` |
+| [Comic CSS](https://m2g.pro/connect/comic/comic.css) | 3624 | `aef77b860b284bf9b6445edaf13ea62c52031372e9c6f2b14f7faf3f0732e3a9` |
+| [Comic PNG](https://m2g.pro/connect/media/comic-0.4.5.12.png) | 2281635 | `a95ad5541043cabc2b6901e43c4cdef5425f6194a85db3b6d72da674b6904bcc` |
+
+The six original Connect files were hashed before and after this deployment and remained unchanged. A subsequent change added the visible PNG download link; its updated HTML checksum is shown above, with the other eight files unchanged. [Addon source and verification receipt](assets/site-package/comic-addon/README.md) are recorded separately. The PNG is referenced by its existing immutable GitHub URL and checksum, without another upload.
+
+The original site ZIP predates this addon. Its installer replaces the whole Connect directory, so a future full-site deployment must include the comic addon to retain that page.
+
 ## Product verification and limits
 
 The release passed **21 backend integration tests, 14 Node worker tests and 18 offline DOM checks**. A live seller synchronized six listings. A live buyer saw the Telegram control in the seller contact block and opened the expected Telegram destination tab; the first contact changed the balance from 50 to 49 and the repeat remained at 49. Loading the destination Telegram chat page did not complete during the VM check and is not claimed as verified.
