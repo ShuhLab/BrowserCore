@@ -87,7 +87,7 @@
       "platform": "facebook",
       "public_page_url": "https://www.facebook.com/388998675185013",
       "format": "static_comic_or_documentation_video",
-      "state": "blocked_topic_01_video_quality_motion_revision_required",
+      "state": "configured_in_primary_publisher_awaiting_animated_topic_01_submission",
       "existing_queue_publication_confirmed": true,
       "topic_01_receipt_pending": true,
       "last_attempt": {
@@ -178,9 +178,9 @@
         "image_size_bytes": 2281635,
         "image_width": 1122,
         "image_height": 1402,
-        "video_url": "https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/intro-0.4.5.12.mp4",
-        "video_sha256": "032d034af51d009a061edf9e62cf40f45a94f7c0832efd5a36780a264ba16b62",
-        "video_size_bytes": 4145138,
+        "video_url": "https://raw.githubusercontent.com/ShuhLab/BrowserCore/da30c1658953e190d991de1180ccac87df08dd79/docs/m2g-connect/assets/intro-animated-0.4.5.12.mp4",
+        "video_sha256": "6a511af9891517f9cceb9c958ee0487627ec3d6f10c3212ae636b0b0b4a5cb6c",
+        "video_size_bytes": 4438207,
         "video_duration_seconds": 24,
         "video_width": 1080,
         "video_height": 1920,
@@ -193,8 +193,26 @@
         "tts": false,
         "music_origin": "original_synthesis_without_external_samples",
         "raw_https_download_and_sha256_verified": true,
-        "video_publication_state": "blocked_quality_gate_motion_revision_required",
-        "video_replacement_state": "in_preparation"
+        "video_publication_state": "ready_for_platform_submission_not_published",
+        "video_replacement_state": "published_as_documentation_asset",
+        "previous_videos": [
+          {
+            "url": "https://raw.githubusercontent.com/ShuhLab/BrowserCore/8e90626fbcd7795c3dc2d31ac04da33d37b64b3a/docs/m2g-connect/assets/intro-0.4.5.12.mp4",
+            "sha256": "032d034af51d009a061edf9e62cf40f45a94f7c0832efd5a36780a264ba16b62",
+            "size_bytes": 4145138,
+            "state": "superseded",
+            "facebook_published": false,
+            "reason": "publisher_quality_gate_requires_substantial_motion"
+          }
+        ],
+        "video_quality_check": {
+          "status": "passed",
+          "significant_pairs": 26,
+          "sampled_pairs": 47,
+          "minimum_required": 11,
+          "scope": "prepublication_motion_validator"
+        },
+        "git_blob_sha": "eb5f844557dc9abbed5f7ea2757d82324a9b25f7"
       }
     },
     {
