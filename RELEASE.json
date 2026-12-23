@@ -1,35 +1,35 @@
 {
   "release_status": "technical_beta",
   "server_version": "0.8.4-beta",
-  "agent_version": "0.7.48-beta",
-  "linux_agent_version": "0.7.48-beta",
-  "extension_version": "0.7.48",
+  "agent_version": "0.7.67-beta",
+  "linux_agent_version": "0.7.67-beta",
+  "extension_version": "0.7.67",
   "windows_package_version": "0.8.7-beta",
   "autoupdate": {
     "channel": "beta",
-    "manifest_url": "https://browser.m2g.pro/downloads/browsercore-beta-updates-v2.json",
-    "signature_url": "https://browser.m2g.pro/downloads/browsercore-beta-updates-v2.sig",
+    "manifest_url": "https://browser.m2g.pro/downloads/browsercore-beta-updates-v3.json",
+    "signature_url": "https://browser.m2g.pro/downloads/browsercore-beta-updates-v3.sig",
     "ed25519_public_key_hex": "ad1f40ce4961e1c512793a6a101bea4f7a3a1201d6e3983de65bc11adadc0b70",
     "macos_linux": true,
     "windows": false,
     "bootstrap_required": true,
-    "note": "Signed v2 remains 0.7.23-beta; signed v3 remains 0.7.41-beta. Current 0.7.48 packages are manual unsigned beta previews, not signed unattended updates.",
-    "signed_v3_version": "0.7.41-beta"
+    "note": "Signed v3 channel: Mac application and extension update together; Linux BYO agent package. Legacy v1/v2 and standalone Windows require a compatible installer. Automatic checks every 8 hours, manual on demand.",
+    "signed_v3_version": "0.7.67-beta"
   },
   "payments_enabled": false,
   "secret_handoff_enabled": true,
   "artifacts": [
     {
-      "filename": "BrowserCore-Mac-OneClick-0.7.48-beta.zip",
-      "url": "https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.48-beta.zip",
-      "sha256": "b7aa60c889e25bff98eb3cd5b00eb68165f3f25fd84f41e4c3b5a5052d97985a",
-      "size_bytes": 826445
+      "filename": "BrowserCore-Mac-OneClick-0.7.67-beta.zip",
+      "url": "https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.67-beta.zip",
+      "sha256": "5fec190397d1c8375e95d786a3688df254a7384c854304a891f56dcfc68d6b6e",
+      "size_bytes": 929395
     },
     {
-      "filename": "BrowserCore-Linux-BYO-0.7.48-beta.tar.gz",
-      "url": "https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.48-beta.tar.gz",
-      "sha256": "ed02e966f22319942bff9c9b82aa719dfb832bc72dd8ef72f2d94da0b5cef3b1",
-      "size_bytes": 118291
+      "filename": "BrowserCore-Linux-BYO-0.7.67-beta.tar.gz",
+      "url": "https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.67-beta.tar.gz",
+      "sha256": "773eb860796d4b612f4f2c7806c4beb75152316b7ecc4708b2b22a755a567e4c",
+      "size_bytes": 124262
     },
     {
       "filename": "BrowserCore-Windows-Standalone-0.8.7-beta.zip",
@@ -38,21 +38,24 @@
       "size_bytes": 133866
     },
     {
-      "filename": "BrowserCore-Extension-0.7.48.zip",
-      "url": "https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.48.zip",
-      "sha256": "a2e04019e81e3f1d025a7cd71a967bb9c11fdb303b7de3b6fbe9e663f898ab15",
-      "size_bytes": 79533
+      "filename": "BrowserCore-Extension-0.7.67.zip",
+      "url": "https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.67.zip",
+      "sha256": "12d2ff6dde4b360c0ee1b838d45da60a14e747b47c88937e9f8a10a1645ffd02",
+      "size_bytes": 115497
     }
   ],
   "distribution": "manual_attended_preview",
-  "release_date": "2026-12-06",
+  "release_date": "2026-12-23",
   "features": [
     "local_file_stream_upload",
     "tracked_download_to_approved_folder",
     "standalone_playwright_download_upload",
     "cross_window_text_transfer",
     "custom_playlist_controls",
-    "owner_scoped_tabs"
+    "owner_scoped_tabs",
+    "dedicated_work_window",
+    "background_tab_open_reuse_and_file_transfer",
+    "explicit_window_focus"
   ],
   "acceptance": {
     "mac_owner_report": "new file workflow confirmed working by owner",
@@ -60,6 +63,7 @@
     "standalone_playwright_cycle_bytes": 16777216,
     "windows_device_acceptance": "pending",
     "linux_package_device_acceptance": "pending",
-    "site_upload_confirmation": "separate"
+    "site_upload_confirmation": "separate",
+    "mac_0_7_67_device_acceptance": "pending"
   }
 }
