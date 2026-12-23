@@ -1,3 +1,11 @@
+## 23 December 2026 — Browser Core 0.7.67 / Windows standalone 0.8.7
+
+**Dedicated work window, without automatic focus stealing.** Opening or reusing authorized tabs and ordinary file transfers run in the background. Use the explicit `focus` command with selector `bc:window` only when foreground work is required; check `foreground_confirmed`. Actions that genuinely need an active screen do not silently take over the owner's window. Existing tab consent and local file-folder restrictions continue to apply.
+
+[Mac 0.7.67](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.67-beta.zip) · [Chrome extension 0.7.67](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.67.zip) · [Linux BYO 0.7.67](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.67-beta.tar.gz) · [Windows standalone 0.8.7](https://browser.m2g.pro/downloads/BrowserCore-Windows-Standalone-0.8.7-beta.zip) · [Release manifest / SHA-256](https://browser.m2g.pro/downloads/browser-core-release.json).
+
+Signed beta update v3 publishes 0.7.67-beta for Mac and Linux. Update both the Mac agent and extension; automatic checks are every 8 hours when enabled. The Windows standalone package remains 0.8.7-beta. Chromium focus tests passed; the package sizes and SHA-256 values were independently verified on both HTTPS mirrors. Physical Mac acceptance of this new version is still pending; the earlier file-workflow acceptance does not prove installation of 0.7.67.
+
 ## 3 December 2026 — Mac 0.7.38 / Windows standalone 0.8.6 attended beta
 
 [Mac OneClick 0.7.38](https://m2g.pro/browser-core/downloads/BrowserCore-Mac-OneClick-0.7.38-beta.zip) · [Chrome extension 0.7.38](https://m2g.pro/browser-core/downloads/BrowserCore-Extension-0.7.38.zip) · [Windows standalone 0.8.6](https://m2g.pro/browser-core/downloads/BrowserCore-Windows-Standalone-0.8.6-beta.zip)
