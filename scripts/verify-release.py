@@ -16,6 +16,8 @@ def get(url, limit=4_000_000):
 
 public = json.loads(get('https://browser.m2g.pro/downloads/browser-core-release.json'))
 assert public == release, 'Website and repository release metadata differ'
+mirror = json.loads(get('https://m2g.pro/browser-core/downloads/browser-core-release.json'))
+assert mirror == release, 'Mirror and repository release metadata differ'
 archives = {}
 for entry in release['artifacts']:
     for base in ('https://browser.m2g.pro/downloads/', 'https://m2g.pro/browser-core/downloads/'):
@@ -36,11 +38,14 @@ with zipfile.ZipFile(io.BytesIO(archives[mac_name])) as mac, zipfile.ZipFile(io.
         assert mac.read(packaged) == ext.read(name), 'Mac extension drift: ' + basename
     m = json.loads(ext.read(next(n for n in ext.namelist() if n.endswith('manifest.json'))))
     assert m['version'] == release['extension_version']
-    # Chrome optional capabilities require a direct user gesture. They do not
-    # grant background access, unlike an always-on host permission.
-    assert set(m.get('optional_permissions', [])) == {'tabCapture', 'offscreen'}
+    # Since 0.7.35, tab groups and HTTPS permissions are optional and requested
+    # from the owner in the popup. Downloads is optional for the file workflow.
+    # Keep exact allowlists: no mandatory host access, static content scripts,
+    # HTTP origins, or unreviewed additional permissions.
+    assert set(m.get('optional_permissions', [])) == {'tabCapture', 'offscreen', 'tabGroups', 'downloads'}
     assert not m.get('host_permissions')
-    assert not m.get('optional_host_permissions')
+    assert set(m.get('optional_host_permissions', [])) == {'https://*/*'}
+    assert not m.get('content_scripts')
     assert set(m['permissions']) == {'activeTab', 'scripting', 'nativeMessaging', 'storage', 'alarms'}
 for language in ('', 'ru/', 'de/', 'fr/', 'es/', 'pt/', 'zh/', 'ar/', 'hi/', 'tr/'):
     page = get('https://browser.m2g.pro/' + language).decode()
@@ -48,6 +53,7 @@ for language in ('', 'ru/', 'de/', 'fr/', 'es/', 'pt/', 'zh/', 'ar/', 'hi/', 'tr
     assert '/downloads/' + ext_name in page, 'Missing extension link: ' + language
     assert 'id="current-release"' in page
 linux = next(e for e in release['artifacts'] if 'Linux-BYO-' in e['filename'])
-installer = get('https://browser.m2g.pro/downloads/install-linux.sh').decode()
-assert linux['filename'] in installer and linux['sha256'] in installer
+for base in ('https://browser.m2g.pro/downloads/', 'https://m2g.pro/browser-core/downloads/'):
+    installer = get(base + 'install-linux.sh').decode()
+    assert linux['filename'] in installer and linux['sha256'] in installer, 'Old Linux installer: ' + base
 print('RELEASE_CONSISTENCY_PASSED: public hashes, two mirrors, bundled extension, 10 languages, Linux installer')
