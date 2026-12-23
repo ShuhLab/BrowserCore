@@ -1,4 +1,4 @@
-b7aa60c889e25bff98eb3cd5b00eb68165f3f25fd84f41e4c3b5a5052d97985a  BrowserCore-Mac-OneClick-0.7.48-beta.zip
-ed02e966f22319942bff9c9b82aa719dfb832bc72dd8ef72f2d94da0b5cef3b1  BrowserCore-Linux-BYO-0.7.48-beta.tar.gz
+5fec190397d1c8375e95d786a3688df254a7384c854304a891f56dcfc68d6b6e  BrowserCore-Mac-OneClick-0.7.67-beta.zip
+773eb860796d4b612f4f2c7806c4beb75152316b7ecc4708b2b22a755a567e4c  BrowserCore-Linux-BYO-0.7.67-beta.tar.gz
 dd3fe79dc05de3fa0149348905fdb7ccfeb9f273cab39c5070e6d98980daf68f  BrowserCore-Windows-Standalone-0.8.7-beta.zip
-a2e04019e81e3f1d025a7cd71a967bb9c11fdb303b7de3b6fbe9e663f898ab15  BrowserCore-Extension-0.7.48.zip
+12d2ff6dde4b360c0ee1b838d45da60a14e747b47c88937e9f8a10a1645ffd02  BrowserCore-Extension-0.7.67.zip
