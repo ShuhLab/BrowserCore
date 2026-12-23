@@ -6,6 +6,16 @@
 
 [M2G Connect website](https://m2g.pro/connect/) · [Guide and setup](docs/m2g-connect/README.md) · [Инструкция на русском](docs/m2g-connect/README.ru.md) · [Download extension 0.4.5.12](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip). M2G Connect uses its own version numbers and manual installation; Browser Core releases continue below.
 
+## 23 December 2026 — Browser Core 0.7.67 / Windows standalone 0.8.7
+
+**Dedicated work window, without automatic focus stealing.** Opening or reusing authorized tabs and ordinary file transfers run in the background. Use the explicit `focus` command with selector `bc:window` only when foreground work is required; check `foreground_confirmed`. Actions that genuinely need an active screen do not silently take over the owner's window. Existing tab consent and local file-folder restrictions continue to apply.
+
+[Mac 0.7.67](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.67-beta.zip) · [Chrome extension 0.7.67](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.67.zip) · [Linux BYO 0.7.67](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.67-beta.tar.gz) · [Windows standalone 0.8.7](https://browser.m2g.pro/downloads/BrowserCore-Windows-Standalone-0.8.7-beta.zip) · [Release manifest / SHA-256](https://browser.m2g.pro/downloads/browser-core-release.json).
+
+Signed beta update v3 publishes 0.7.67-beta for Mac and Linux. Update both the Mac agent and extension; automatic checks are every 8 hours when enabled. The Windows standalone package remains 0.8.7-beta. Chromium focus tests passed; the package sizes and SHA-256 values were independently verified on both HTTPS mirrors. Physical Mac acceptance of this new version is still pending; the earlier file-workflow acceptance does not prove installation of 0.7.67.
+
+---
+
 ## 6 December 2026 — Browser Core 0.7.48 / Windows standalone 0.8.7
 
 **New: download → approved local folder → upload in another authorized tab, without repeated system dialogs.** Large files are transferred locally through Native Messaging; file contents do not pass through MCP. Chrome tracks completed downloads and the local agent verifies the saved file. The standalone app uses Playwright for both directions.
@@ -20,7 +30,7 @@ The owner confirmed the new file workflow on Mac. Real isolated Chromium: 271 MB
 
 ---
 
-**Historical release notes below:** older version numbers, tests and limitations describe their dated releases, not the current 0.7.48 preview.
+**Historical release notes below:** older version numbers, tests and limitations describe their dated releases, not the current 0.7.67 beta.
 
 ## 3 December 2026 — Mac 0.7.38 / Windows standalone 0.8.6 attended beta
 
