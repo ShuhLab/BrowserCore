@@ -6,6 +6,16 @@
 
 [M2G Connect website](https://m2g.pro/connect/) · [Guide and setup](docs/m2g-connect/README.md) · [Инструкция на русском](docs/m2g-connect/README.ru.md) · [Download extension 0.4.5.12](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip). M2G Connect uses its own version numbers and manual installation; Browser Core releases continue below.
 
+## 24 December 2026 — Desktop-control research pilot (Mac)
+
+Browser Core is expanding from consent-scoped browser automation toward separately authorized desktop workflows. The attended 0.7.71 Mac candidate includes a local, opt-in application-launch pilot (Calculator and TextEdit only), one-shot permissions, expiry and revocation, and a private action journal. It does not expose a general shell, arbitrary file access or unrestricted remote desktop control. The agent and browser extension have reconnected on an attended Mac test and a live browser publication workflow passed; physical acceptance of the desktop launch and the separate remote Desktop MCP route is still pending. This is not a generally released desktop-control feature.
+
+**Intel Mac transition:** [OpenAI's official notice](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex) states that official support for its Intel Mac desktop app, Codex CLI and IDE extension ends January 15, 2027; existing installations are not planned to be disabled. Browser Core's own user-scoped agent is a separate application and does not depend on the ChatGPT desktop app for its existing browser workflow. Intel/macOS compatibility of new desktop functions will be reported after device-specific testing.
+
+The signed public download channel remains separate from the attended pilot. [Current release manifest and downloads](https://browser.m2g.pro/downloads/browser-core-release.json).
+
+---
+
 ## 23 December 2026 — Browser Core 0.7.67 / Windows standalone 0.8.7
 
 **Dedicated work window, without automatic focus stealing.** Opening or reusing authorized tabs and ordinary file transfers run in the background. Use the explicit `focus` command with selector `bc:window` only when foreground work is required; check `foreground_confirmed`. Actions that genuinely need an active screen do not silently take over the owner's window. Existing tab consent and local file-folder restrictions continue to apply.
