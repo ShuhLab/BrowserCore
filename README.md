@@ -6,13 +6,23 @@
 
 [M2G Connect website](https://m2g.pro/connect/) · [Guide and setup](docs/m2g-connect/README.md) · [Инструкция на русском](docs/m2g-connect/README.ru.md) · [Download extension 0.4.5.12](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip). M2G Connect uses its own version numbers and manual installation; Browser Core releases continue below.
 
+## 25 December 2026 — Signed Browser Core 0.7.72 beta
+
+[Mac 0.7.72](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.72-beta.zip) · [Chrome extension 0.7.72](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.72.zip) · [Linux BYO 0.7.72](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.72-beta.tar.gz) · [Signed release manifest and SHA-256](https://browser.m2g.pro/downloads/browser-core-release.json).
+
+This beta fixes recovery and explicit focus of the dedicated browser work window when the cached window reference is lost. Recovery is scoped to the exact agent-created grant, window ID, tab and origin; it does not search for or take control of unrelated personal windows. Isolated Chromium regression tests and package integrity checks passed. Both official HTTPS mirrors now serve immutable versioned artifacts, and the pinned Ed25519 signed v3 update channel has advanced to 0.7.72-beta. Compatible enabled Mac/Linux agents check automatically every eight hours; the Mac extension and agent update together. Windows remains 0.8.7-beta.
+
+**Acceptance boundary:** the signed publication is verified. Physical Mac installation of 0.7.72 and RuTube's server-side acceptance of the uploaded file must be checked separately. Being able to select a local file does not establish a completed website upload. The local desktop application-launch pilot remains a separately consent-scoped research feature, not general remote desktop control.
+
+---
+
 ## 24 December 2026 — Desktop-control research pilot (Mac)
 
 Browser Core is expanding from consent-scoped browser automation toward separately authorized desktop workflows. The attended 0.7.71 Mac candidate includes a local, opt-in application-launch pilot (Calculator and TextEdit only), one-shot permissions, expiry and revocation, and a private action journal. It does not expose a general shell, arbitrary file access or unrestricted remote desktop control. The agent and browser extension have reconnected on an attended Mac test and a live browser publication workflow passed; physical acceptance of the desktop launch and the separate remote Desktop MCP route is still pending. This is not a generally released desktop-control feature.
 
 **Intel Mac transition:** [OpenAI's official notice](https://help.openai.com/en/articles/20001756-end-of-intel-mac-support-for-chatgpt-and-codex) states that official support for its Intel Mac desktop app, Codex CLI and IDE extension ends January 15, 2027; existing installations are not planned to be disabled. Browser Core's own user-scoped agent is a separate application and does not depend on the ChatGPT desktop app for its existing browser workflow. Intel/macOS compatibility of new desktop functions will be reported after device-specific testing.
 
-The signed public download channel remains separate from the attended pilot. [Current release manifest and downloads](https://browser.m2g.pro/downloads/browser-core-release.json).
+The research pilot remains separately scoped; the current signed beta is described above. [Current release manifest and downloads](https://browser.m2g.pro/downloads/browser-core-release.json).
 
 ---
 
@@ -40,7 +50,7 @@ The owner confirmed the new file workflow on Mac. Real isolated Chromium: 271 MB
 
 ---
 
-**Historical release notes below:** older version numbers, tests and limitations describe their dated releases, not the current 0.7.67 beta.
+**Historical release notes below:** older version numbers, tests and limitations describe their dated releases, not the current signed beta described above.
 
 ## 3 December 2026 — Mac 0.7.38 / Windows standalone 0.8.6 attended beta
 
