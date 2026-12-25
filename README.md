@@ -6,6 +6,12 @@
 
 [M2G Connect website](https://m2g.pro/connect/) · [Guide and setup](docs/m2g-connect/README.md) · [Инструкция на русском](docs/m2g-connect/README.ru.md) · [Download extension 0.4.5.12](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip). M2G Connect uses its own version numbers and manual installation; Browser Core releases continue below.
 
+## 25 December 2026 — Signed Browser Core 0.7.74 diagnostic beta
+
+[Mac 0.7.74](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.74-beta.zip) · [Chrome extension 0.7.74](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.74.zip) · [Linux BYO 0.7.74](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.74-beta.tar.gz) · [Signed release manifest](https://browser.m2g.pro/downloads/browser-core-release.json).
+
+This diagnostic release reports exact foreground, URL match and work-window evidence for a still-authorized tab, and identifies the stage of an uncertain migration. It does not disclose other windows' URLs, titles, identities or contents, and does not change picker safety guards. Isolated Chromium tests verify inactive and wrong-URL detection, foreground readback, privacy, and revoked/paused blocking. Both mirrors are verified; physical 0.7.73 was installed successfully but the original live picker issue remained. This is diagnostic, not a confirmed RuTube fix.
+
 ## 25 December 2026 — Signed Browser Core 0.7.73 beta
 
 [Mac 0.7.73](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.73-beta.zip) · [Chrome extension 0.7.73](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.73.zip) · [Linux BYO 0.7.73](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.73-beta.tar.gz) · [Signed release manifest and SHA-256](https://browser.m2g.pro/downloads/browser-core-release.json).
