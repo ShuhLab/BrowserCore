@@ -6,6 +6,12 @@
 
 [M2G Connect website](https://m2g.pro/connect/) · [Guide and setup](docs/m2g-connect/README.md) · [Инструкция на русском](docs/m2g-connect/README.ru.md) · [Download extension 0.4.5.12](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip). M2G Connect uses its own version numbers and manual installation; Browser Core releases continue below.
 
+## 25 December 2026 — Signed Browser Core 0.7.76 beta
+
+[Mac 0.7.76](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.76-beta.zip) · [Chrome extension 0.7.76](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.76.zip) · [Linux BYO 0.7.76](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.76-beta.tar.gz) · [Signed release manifest](https://browser.m2g.pro/downloads/browser-core-release.json).
+
+A verified native radio/checkbox can now be activated through its uniquely associated, visible HTML label when the input itself is covered by that label. RuTube playlist selection supports the exact newly exposed, linked listbox of the modal's playlist combobox. Unrelated overlays, outside dialogs and unapproved controls remain blocked; existing select and access regression tests passed. Physical 0.7.75 work-window focus and the first real RuTube Short receipt were confirmed; 0.7.76 scheduling/playlist acceptance on Mac remains pending.
+
 ## 25 December 2026 — Signed Browser Core 0.7.75 beta
 
 [Mac 0.7.75](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.75-beta.zip) · [Chrome extension 0.7.75](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.75.zip) · [Linux BYO 0.7.75](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.75-beta.tar.gz) · [Signed release manifest](https://browser.m2g.pro/downloads/browser-core-release.json).
