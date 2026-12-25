@@ -6,6 +6,12 @@
 
 [M2G Connect website](https://m2g.pro/connect/) · [Guide and setup](docs/m2g-connect/README.md) · [Инструкция на русском](docs/m2g-connect/README.ru.md) · [Download extension 0.4.5.12](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip). M2G Connect uses its own version numbers and manual installation; Browser Core releases continue below.
 
+## 25 December 2026 — Signed Browser Core 0.7.73 beta
+
+[Mac 0.7.73](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.73-beta.zip) · [Chrome extension 0.7.73](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.73.zip) · [Linux BYO 0.7.73](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.73-beta.tar.gz) · [Signed release manifest and SHA-256](https://browser.m2g.pro/downloads/browser-core-release.json).
+
+On explicit work-window focus, a previously agent-created root tab with a still-valid exact grant but missing work-window evidence can be relocated to a dedicated verified work window. Existing personal or ungranted tabs are not moved or adopted; pinned, paused, revoked and ambiguous identities remain blocked. Per-grant work-window evidence is saved for future update handoffs. Isolated Chromium migration and previous window recovery tests passed; the full in-place extension reload test was inconclusive in the isolated harness. Physical 0.7.72 auto-update was verified on Mac, but the live Studio focus failure persisted. Both signed 0.7.73 mirrors are verified; physical 0.7.73 and RuTube receipt acceptance are pending. No new permissions or arbitrary desktop control. Windows remains 0.8.7-beta.
+
 ## 25 December 2026 — Signed Browser Core 0.7.72 beta
 
 [Mac 0.7.72](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.72-beta.zip) · [Chrome extension 0.7.72](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.72.zip) · [Linux BYO 0.7.72](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.72-beta.tar.gz) · [Signed release manifest and SHA-256](https://browser.m2g.pro/downloads/browser-core-release.json).
