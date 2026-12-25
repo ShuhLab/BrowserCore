@@ -6,6 +6,12 @@
 
 [M2G Connect website](https://m2g.pro/connect/) · [Guide and setup](docs/m2g-connect/README.md) · [Инструкция на русском](docs/m2g-connect/README.ru.md) · [Download extension 0.4.5.12](https://m2g.pro/connect/releases/m2g-connect-0.4.5.12.zip). M2G Connect uses its own version numbers and manual installation; Browser Core releases continue below.
 
+## 25 December 2026 — Signed Browser Core 0.7.75 beta
+
+[Mac 0.7.75](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.75-beta.zip) · [Chrome extension 0.7.75](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.75.zip) · [Linux BYO 0.7.75](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.75-beta.tar.gz) · [Signed release manifest](https://browser.m2g.pro/downloads/browser-core-release.json).
+
+Fixed the reproduced tab-group regression: Chrome's group creation defaults to the current window unless the target window is explicit. On the physical Mac, the advertised work window and the actual grouped tab's window differed. In isolated Chromium the old code reproduced that exact relocation; 0.7.75 explicitly binds new groups to the verified work window, validates existing groups and checks the physical tab after grouping. Fresh root, child, legacy misplaced-root recovery and real foreground tests passed, with ungranted windows unchanged. See [Chrome Tabs API: group](https://developer.chrome.com/docs/extensions/reference/api/tabs#method-group). Both signed mirrors are verified; physical 0.7.75 and actual RuTube upload acceptance remain pending.
+
 ## 25 December 2026 — Signed Browser Core 0.7.74 diagnostic beta
 
 [Mac 0.7.74](https://browser.m2g.pro/downloads/BrowserCore-Mac-OneClick-0.7.74-beta.zip) · [Chrome extension 0.7.74](https://browser.m2g.pro/downloads/BrowserCore-Extension-0.7.74.zip) · [Linux BYO 0.7.74](https://browser.m2g.pro/downloads/BrowserCore-Linux-BYO-0.7.74-beta.tar.gz) · [Signed release manifest](https://browser.m2g.pro/downloads/browser-core-release.json).
